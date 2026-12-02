@@ -1,6 +1,6 @@
 {
   "version": "2.0.1",
-  "buildId": "dc4510fc572d8377",
+  "buildId": "2d79f315a0342b2e",
   "nodes": [
     {
       "id": "glossary:blockchain",
@@ -11664,6 +11664,14 @@
       "label": "Canada’s AI Compute Fund Should Buy Portability, Not Dependence",
       "canonicalUrl": "/topics/canada-ai-compute-fund-portability-not-dependence",
       "categoryId": "6a4cfe7ce8ddbcb85df987d3",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "topic:canada-tokenization-call-claims-tests",
+      "type": "topic",
+      "label": "Canada’s Tokenization Call Should Turn Claims Into Tests",
+      "canonicalUrl": "/topics/canada-tokenization-call-claims-tests",
+      "categoryId": "6a4cfe7ce8ddbcb85df987d0",
       "difficulty": "intermediate"
     },
     {
@@ -83123,6 +83131,782 @@
       "difficulty": null
     },
     {
+      "id": "news:anthropics-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+      "type": "news",
+      "label": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+      "canonicalUrl": "/news/anthropics-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders",
+      "type": "news",
+      "label": "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders",
+      "canonicalUrl": "/news/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:usd1-recovered-its-peg-but-can-gates-customers-get-their-tokens-back-on-time",
+      "type": "news",
+      "label": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
+      "canonicalUrl": "/news/usd1-recovered-its-peg-but-can-gates-customers-get-their-tokens-back-on-time",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:mercado-bitcoin-restores-more-trading-services-after-49m-hack",
+      "type": "news",
+      "label": "Mercado Bitcoin restores more trading services after $49M hack",
+      "canonicalUrl": "/news/mercado-bitcoin-restores-more-trading-services-after-49m-hack",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:galaxy-led-investors-buy-103m-in-sky-tokens-to-ease-liquidity-crunch",
+      "type": "news",
+      "label": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
+      "canonicalUrl": "/news/galaxy-led-investors-buy-103m-in-sky-tokens-to-ease-liquidity-crunch",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:anthropic-plans-announcement-on-post-quantum-encryption-security-reuters",
+      "type": "news",
+      "label": "Anthropic plans announcement on post-quantum encryption security: Reuters",
+      "canonicalUrl": "/news/anthropic-plans-announcement-on-post-quantum-encryption-security-reuters",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-led-by-credit-funds",
+      "type": "news",
+      "label": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
+      "canonicalUrl": "/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-led-by-credit-funds",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-misses-tech-rally-as-anthropic-reclaims-100",
+      "type": "news",
+      "label": "Bitcoin misses tech rally as Anthropic reclaims $100",
+      "canonicalUrl": "/news/bitcoin-misses-tech-rally-as-anthropic-reclaims-100",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:galaxys-103-million-sky-deal-takes-aim-at-defis-withdrawal-crisis",
+      "type": "news",
+      "label": "Galaxy’s $103 Million SKY Deal Takes Aim at DeFi’s Withdrawal Crisis",
+      "canonicalUrl": "/news/galaxys-103-million-sky-deal-takes-aim-at-defis-withdrawal-crisis",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitmine-buys-7-640-ethereum-portfolio-down-3-6-billion-in-4-weeks",
+      "type": "news",
+      "label": "Bitmine Buys 7,640 Ethereum, Portfolio Down $3.6 Billion in 4 Weeks",
+      "canonicalUrl": "/news/bitmine-buys-7-640-ethereum-portfolio-down-3-6-billion-in-4-weeks",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:trump-media-borrows-450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
+      "type": "news",
+      "label": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
+      "canonicalUrl": "/news/trump-media-borrows-450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:anthropics-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+      "type": "news",
+      "label": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
+      "canonicalUrl": "/news/anthropics-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:u-s-senate-committee-advances-cftc-nominees-to-final-vote",
+      "type": "news",
+      "label": "U.S. Senate committee advances CFTC nominees to final vote",
+      "canonicalUrl": "/news/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:crypto-exchanges-hold-13-9b-in-bitcoin-outside-of-cold-storage-cryptoquant",
+      "type": "news",
+      "label": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
+      "canonicalUrl": "/news/crypto-exchanges-hold-13-9b-in-bitcoin-outside-of-cold-storage-cryptoquant",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:anthropic-tests-14-day-speed-limit-on-ai-models-building-successors",
+      "type": "news",
+      "label": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
+      "canonicalUrl": "/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:cosmos-hub-to-restart-after-pausing-12-hours-to-patch-vulnerability",
+      "type": "news",
+      "label": "Cosmos Hub to restart after pausing 12 hours to patch vulnerability",
+      "canonicalUrl": "/news/cosmos-hub-to-restart-after-pausing-12-hours-to-patch-vulnerability",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-exchange-reserves-93-in-cold-storage-213-000-btc-in-hot-wallets",
+      "type": "news",
+      "label": "Bitcoin Exchange Reserves: 93% in Cold Storage, 213,000 BTC in Hot Wallets",
+      "canonicalUrl": "/news/bitcoin-exchange-reserves-93-in-cold-storage-213-000-btc-in-hot-wallets",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:strategys-bitcoin-holdings-hit-852-500-buyback-could-save-28m-a-year",
+      "type": "news",
+      "label": "Strategy’s Bitcoin Holdings Hit 852,500. Buyback Could Save $28M a Year",
+      "canonicalUrl": "/news/strategys-bitcoin-holdings-hit-852-500-buyback-could-save-28m-a-year",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-whale-closes-121-million-in-shorts-in-just-over-five-hours",
+      "type": "news",
+      "label": "Bitcoin Whale Closes $121 Million in Shorts in Just Over Five Hours",
+      "canonicalUrl": "/news/bitcoin-whale-closes-121-million-in-shorts-in-just-over-five-hours",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:why-is-bitcoin-dropping-a-nearly-24-rout-and-5-78b-in-etf-outflows",
+      "type": "news",
+      "label": "Why Is Bitcoin Dropping? A Nearly 24% Rout and $5.78B in ETF Outflows",
+      "canonicalUrl": "/news/why-is-bitcoin-dropping-a-nearly-24-rout-and-5-78b-in-etf-outflows",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bnb-price-down-37-in-a-year-its-altcoin-lead-is-near-a-record",
+      "type": "news",
+      "label": "BNB Price Down 37% in a Year. Its Altcoin Lead Is Near a Record",
+      "canonicalUrl": "/news/bnb-price-down-37-in-a-year-its-altcoin-lead-is-near-a-record",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:ai-is-helping-workers-do-more-but-fixing-its-mistakes-is-eating-into-productivity-gains",
+      "type": "news",
+      "label": "AI is helping workers do more but fixing its mistakes is eating into productivity gains",
+      "canonicalUrl": "/news/ai-is-helping-workers-do-more-but-fixing-its-mistakes-is-eating-into-productivity-gains",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-options-traders-had-just-one-hour-to-replace-expiring-hedges-before-deribit-maintenance",
+      "type": "news",
+      "label": "Bitcoin options traders had just one hour to replace expiring hedges before Deribit maintenance",
+      "canonicalUrl": "/news/bitcoin-options-traders-had-just-one-hour-to-replace-expiring-hedges-before-deribit-maintenance",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:anthropic-8217-s-claude-beat-expert-written-code-on-86-of-100-scientific-research-problems",
+      "type": "news",
+      "label": "Anthropic&#8217;s Claude beat expert-written code on 86 of 100 scientific research problems",
+      "canonicalUrl": "/news/anthropic-8217-s-claude-beat-expert-written-code-on-86-of-100-scientific-research-problems",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:hyperliquid-8217-s-139-million-silver-market-exposes-a-hidden-risk-in-24-7-commodity-trading",
+      "type": "news",
+      "label": "Hyperliquid&#8217;s $139 million silver market exposes a hidden risk in 24/7 commodity trading",
+      "canonicalUrl": "/news/hyperliquid-8217-s-139-million-silver-market-exposes-a-hidden-risk-in-24-7-commodity-trading",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:chatgpt-took-22-minutes-to-find-a-likely-artist-behind-a-218-year-old-sketchbook",
+      "type": "news",
+      "label": "ChatGPT took 22 minutes to find a likely artist behind a 218-year-old sketchbook",
+      "canonicalUrl": "/news/chatgpt-took-22-minutes-to-find-a-likely-artist-behind-a-218-year-old-sketchbook",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:xrp-cafe-8217-s-19-400-xrp-hack-left-nft-creators-chasing-proof-of-payment",
+      "type": "news",
+      "label": "XRP Cafe&#8217;s 19,400 XRP hack left NFT creators chasing proof of payment",
+      "canonicalUrl": "/news/xrp-cafe-8217-s-19-400-xrp-hack-left-nft-creators-chasing-proof-of-payment",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:ai-adoption-in-us-health-care-is-lagging-where-it-could-ease-the-administrative-burden",
+      "type": "news",
+      "label": "AI adoption in US health care is lagging where it could ease the administrative burden",
+      "canonicalUrl": "/news/ai-adoption-in-us-health-care-is-lagging-where-it-could-ease-the-administrative-burden",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-whales-defy-market-crash-with-121-000-btc-accumulation-but-face-a-critical-test",
+      "type": "news",
+      "label": "Bitcoin whales defy market crash with 121,000 BTC accumulation but face a critical test",
+      "canonicalUrl": "/news/bitcoin-whales-defy-market-crash-with-121-000-btc-accumulation-but-face-a-critical-test",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:russia-8217-s-22-usdt-tax-threatens-to-undermine-its-new-regulated-crypto-market",
+      "type": "news",
+      "label": "Russia&#8217;s 22% USDT tax threatens to undermine its new regulated crypto market",
+      "canonicalUrl": "/news/russia-8217-s-22-usdt-tax-threatens-to-undermine-its-new-regulated-crypto-market",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc",
+      "type": "news",
+      "label": "Tether spends $10 million buying shares of a Bitcoin miner that holds no BTC",
+      "canonicalUrl": "/news/tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months",
+      "type": "news",
+      "label": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
+      "canonicalUrl": "/news/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider",
+      "type": "news",
+      "label": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
+      "canonicalUrl": "/news/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-reclaims-61-000-zcash-jumps-10-as-anthropics-encryption-scare-proves-theoretical",
+      "type": "news",
+      "label": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+      "canonicalUrl": "/news/bitcoin-reclaims-61-000-zcash-jumps-10-as-anthropics-encryption-scare-proves-theoretical",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
+      "type": "news",
+      "label": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
+      "canonicalUrl": "/news/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-price-rebounds-to-61k-after-worst-monthly-loss-since-june-2022",
+      "type": "news",
+      "label": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
+      "canonicalUrl": "/news/bitcoin-price-rebounds-to-61k-after-worst-monthly-loss-since-june-2022",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:french-banks-133m-hack-tops-november-crypto-linked-thefts-peckshield",
+      "type": "news",
+      "label": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
+      "canonicalUrl": "/news/french-banks-133m-hack-tops-november-crypto-linked-thefts-peckshield",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-etfs-post-worst-month-on-record-with-6-2b-in-outflows",
+      "type": "news",
+      "label": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+      "canonicalUrl": "/news/bitcoin-etfs-post-worst-month-on-record-with-6-2b-in-outflows",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:trump-media-borrows-450m-against-bitcoin-to-repay-convertible-debt",
+      "type": "news",
+      "label": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
+      "canonicalUrl": "/news/trump-media-borrows-450m-against-bitcoin-to-repay-convertible-debt",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:binance-brings-chinas-tokenized-ai-stocks-into-crypto-margin-trading",
+      "type": "news",
+      "label": "Binance Brings China’s Tokenized AI Stocks Into Crypto Margin Trading",
+      "canonicalUrl": "/news/binance-brings-chinas-tokenized-ai-stocks-into-crypto-margin-trading",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:tether-usdt-launches-on-zero-with-tech-behind-120-billion-in-transfers",
+      "type": "news",
+      "label": "Tether USDT Launches on Zero With Tech Behind $120 Billion in Transfers",
+      "canonicalUrl": "/news/tether-usdt-launches-on-zero-with-tech-behind-120-billion-in-transfers",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:dogecoin-price-falls-back-below-0-06-after-27-spot-volume-jump",
+      "type": "news",
+      "label": "Dogecoin Price Falls Back Below $0.06 After 27% Spot Volume Jump",
+      "canonicalUrl": "/news/dogecoin-price-falls-back-below-0-06-after-27-spot-volume-jump",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:pepe-whale-moves-1-06-trillion-tokens-after-26m-in-paper-gains-vanish",
+      "type": "news",
+      "label": "PEPE Whale Moves 1.06 Trillion Tokens After $26M in Paper Gains Vanish",
+      "canonicalUrl": "/news/pepe-whale-moves-1-06-trillion-tokens-after-26m-in-paper-gains-vanish",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:trump-linked-wlfi-price-crash-1-46b-bet-faces-1-36b-paper-loss",
+      "type": "news",
+      "label": "Trump Linked WLFI Price Crash: $1.46B Bet Faces $1.36B Paper Loss",
+      "canonicalUrl": "/news/trump-linked-wlfi-price-crash-1-46b-bet-faces-1-36b-paper-loss",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitmine-8217-s-10-billion-ethereum-bet-faces-the-same-ai-threat-tom-lee-says-could-accelerate-adoption",
+      "type": "news",
+      "label": "BitMine&#8217;s $10 billion Ethereum bet faces the same AI threat Tom Lee says could accelerate adoption",
+      "canonicalUrl": "/news/bitmine-8217-s-10-billion-ethereum-bet-faces-the-same-ai-threat-tom-lee-says-could-accelerate-adoption",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:tether-brings-built-in-cross-chain-transfers-to-usdt-for-the-first-time-on-layerzeros-new-chain",
+      "type": "news",
+      "label": "Tether brings built-in cross-chain transfers to USDT for the first time on LayerZero’s new chain",
+      "canonicalUrl": "/news/tether-brings-built-in-cross-chain-transfers-to-usdt-for-the-first-time-on-layerzeros-new-chain",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:malaysias-first-bitcoin-etf-lets-investors-trade-100-units-but-direct-redemptions-require-50-000",
+      "type": "news",
+      "label": "Malaysia’s first Bitcoin ETF lets investors trade 100 units but direct redemptions require 50,000",
+      "canonicalUrl": "/news/malaysias-first-bitcoin-etf-lets-investors-trade-100-units-but-direct-redemptions-require-50-000",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:south-african-crypto-investors-remain-locked-out-five-days-after-easycrypto-security-breach",
+      "type": "news",
+      "label": "South African crypto investors remain locked out five days after EasyCrypto security breach",
+      "canonicalUrl": "/news/south-african-crypto-investors-remain-locked-out-five-days-after-easycrypto-security-breach",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:aave-raises-etherfis-borrowing-limit-by-64-but-liquidity-covers-just-30-of-its-unused-capacity",
+      "type": "news",
+      "label": "Aave raises EtherFi’s borrowing limit by 64% but liquidity covers just 30% of its unused capacity",
+      "canonicalUrl": "/news/aave-raises-etherfis-borrowing-limit-by-64-but-liquidity-covers-just-30-of-its-unused-capacity",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
+      "type": "news",
+      "label": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
+      "canonicalUrl": "/news/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:binance-executive-handled-funds-linked-to-drug-traffickers-after-4-3-billion-u-s-settlement-report",
+      "type": "news",
+      "label": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
+      "canonicalUrl": "/news/binance-executive-handled-funds-linked-to-drug-traffickers-after-4-3-billion-u-s-settlement-report",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:nvidias-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
+      "type": "news",
+      "label": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
+      "canonicalUrl": "/news/nvidias-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:ripples-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-280-million-lead",
+      "type": "news",
+      "label": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
+      "canonicalUrl": "/news/ripples-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-280-million-lead",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:las-vegas-fraudster-gets-12-years-in-prison-for-24-million-fake-ai-crypto-mining-scheme",
+      "type": "news",
+      "label": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
+      "canonicalUrl": "/news/las-vegas-fraudster-gets-12-years-in-prison-for-24-million-fake-ai-crypto-mining-scheme",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
+      "type": "news",
+      "label": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
+      "canonicalUrl": "/news/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:ethereum-researcher-says-anthropics-ai-finding-vindicates-bitcoins-bet-on-hashes",
+      "type": "news",
+      "label": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
+      "canonicalUrl": "/news/ethereum-researcher-says-anthropics-ai-finding-vindicates-bitcoins-bet-on-hashes",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:live-updates-bitcoin-bounces-after-disastrous-november",
+      "type": "news",
+      "label": "Live updates: Bitcoin bounces after disastrous November",
+      "canonicalUrl": "/news/live-updates-bitcoin-bounces-after-disastrous-november",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-investors-caribbean-enclave-would-allow-only-crypto-focused-banks",
+      "type": "news",
+      "label": "Bitcoin investor’s Caribbean enclave would allow only crypto-focused banks",
+      "canonicalUrl": "/news/bitcoin-investors-caribbean-enclave-would-allow-only-crypto-focused-banks",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed",
+      "type": "news",
+      "label": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
+      "canonicalUrl": "/news/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:openai-struggles-to-close-20-billion-round-after-cutting-valuation",
+      "type": "news",
+      "label": "OpenAI struggles to close $20 billion round after cutting valuation",
+      "canonicalUrl": "/news/openai-struggles-to-close-20-billion-round-after-cutting-valuation",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-bounces-to-61-000-after-worst-month-since-2022-etf-outflows-hit-ninth-straight-day",
+      "type": "news",
+      "label": "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day",
+      "canonicalUrl": "/news/bitcoin-bounces-to-61-000-after-worst-month-since-2022-etf-outflows-hit-ninth-straight-day",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:ecb-digital-euro-initiative-draws-interest-from-130-institutions",
+      "type": "news",
+      "label": "ECB digital euro initiative draws interest from 130 institutions",
+      "canonicalUrl": "/news/ecb-digital-euro-initiative-draws-interest-from-130-institutions",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan",
+      "type": "news",
+      "label": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
+      "canonicalUrl": "/news/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:judge-backs-six-week-deadline-to-return-crypto-from-binance-hack",
+      "type": "news",
+      "label": "Judge backs six-week deadline to return crypto from Binance hack",
+      "canonicalUrl": "/news/judge-backs-six-week-deadline-to-return-crypto-from-binance-hack",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:russias-biggest-bank-rolls-out-wallets-with-btc-eth-and-usdt-support",
+      "type": "news",
+      "label": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
+      "canonicalUrl": "/news/russias-biggest-bank-rolls-out-wallets-with-btc-eth-and-usdt-support",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:blockstream-researcher-expects-quantum-safe-bitcoin-proposal-in-2027",
+      "type": "news",
+      "label": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
+      "canonicalUrl": "/news/blockstream-researcher-expects-quantum-safe-bitcoin-proposal-in-2027",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:20-solana-meme-coins-one-wallet-and-a-reported-2-million-profit",
+      "type": "news",
+      "label": "20 Solana Meme Coins, One Wallet and a Reported $2 Million Profit",
+      "canonicalUrl": "/news/20-solana-meme-coins-one-wallet-and-a-reported-2-million-profit",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:11-crypto-wallet-breaches-cost-208-million-in-november",
+      "type": "news",
+      "label": "11 Crypto Wallet Breaches Cost $208 Million in November",
+      "canonicalUrl": "/news/11-crypto-wallet-breaches-cost-208-million-in-november",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:u-s-senate-committee-signs-off-on-trumps-sec-picks-on-way-to-final-confirmation",
+      "type": "news",
+      "label": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
+      "canonicalUrl": "/news/u-s-senate-committee-signs-off-on-trumps-sec-picks-on-way-to-final-confirmation",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date",
+      "type": "news",
+      "label": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
+      "canonicalUrl": "/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:binance-admits-delay-in-firing-executive-over-suspicious-transfers",
+      "type": "news",
+      "label": "Binance admits delay in firing executive over suspicious transfers",
+      "canonicalUrl": "/news/binance-admits-delay-in-firing-executive-over-suspicious-transfers",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:new-cftc-picks-old-hurdles-can-bipartisan-leadership-deliver-for-crypto",
+      "type": "news",
+      "label": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
+      "canonicalUrl": "/news/new-cftc-picks-old-hurdles-can-bipartisan-leadership-deliver-for-crypto",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:cypherpunk-brings-zcash-mining-home-with-8m-data-center-deal",
+      "type": "news",
+      "label": "Cypherpunk brings Zcash mining home with $8M data center deal",
+      "canonicalUrl": "/news/cypherpunk-brings-zcash-mining-home-with-8m-data-center-deal",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:nvidia-ceo-faces-closed-door-congressional-panel-over-china-security-concerns",
+      "type": "news",
+      "label": "Nvidia CEO faces closed-door congressional panel over China security concerns",
+      "canonicalUrl": "/news/nvidia-ceo-faces-closed-door-congressional-panel-over-china-security-concerns",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-stalls-at-61-4k-as-iran-strike-fears-push-oil-to-2-week-high",
+      "type": "news",
+      "label": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
+      "canonicalUrl": "/news/bitcoin-stalls-at-61-4k-as-iran-strike-fears-push-oil-to-2-week-high",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:japans-500-million-xrp-loans-require-1-67-billion-in-collateral",
+      "type": "news",
+      "label": "Japan’s ¥500 Million XRP Loans Require ¥1.67 Billion in Collateral",
+      "canonicalUrl": "/news/japans-500-million-xrp-loans-require-1-67-billion-in-collateral",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:american-bitcoins-460-million-hut-8-deal-starts-with-just-25-million",
+      "type": "news",
+      "label": "American Bitcoin’s $460 Million Hut 8 Deal Starts With Just $25 Million",
+      "canonicalUrl": "/news/american-bitcoins-460-million-hut-8-deal-starts-with-just-25-million",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:binance-uses-bitcoin-itself-to-serve-north-korean-hackers-with-a-6-5-billion-court-order",
+      "type": "news",
+      "label": "Binance uses Bitcoin itself to serve North Korean hackers with a $6.5 billion court order",
+      "canonicalUrl": "/news/binance-uses-bitcoin-itself-to-serve-north-korean-hackers-with-a-6-5-billion-court-order",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:xrp-etfs-lose-their-600-million-inflow-streak-as-xrp-suffers-its-worst-november-in-history",
+      "type": "news",
+      "label": "XRP ETFs lose their $600 million inflow streak as XRP suffers its worst November in history",
+      "canonicalUrl": "/news/xrp-etfs-lose-their-600-million-inflow-streak-as-xrp-suffers-its-worst-november-in-history",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:us-job-openings-hit-a-30-month-high-as-hiring-falls-ahead-of-the-feds-december-decision",
+      "type": "news",
+      "label": "US job openings hit a 30-month high as hiring falls ahead of the Fed’s December decision",
+      "canonicalUrl": "/news/us-job-openings-hit-a-30-month-high-as-hiring-falls-ahead-of-the-feds-december-decision",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:nvidia-moves-to-track-its-ai-chips-worldwide-as-jensen-huang-faces-national-security-scrutiny",
+      "type": "news",
+      "label": "Nvidia moves to track its AI chips worldwide as Jensen Huang faces national security scrutiny",
+      "canonicalUrl": "/news/nvidia-moves-to-track-its-ai-chips-worldwide-as-jensen-huang-faces-national-security-scrutiny",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-fees-nearly-tripled-in-november-but-miners-barely-benefited",
+      "type": "news",
+      "label": "Bitcoin fees nearly tripled in November but miners barely benefited",
+      "canonicalUrl": "/news/bitcoin-fees-nearly-tripled-in-november-but-miners-barely-benefited",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:cardano-8217-s-push-to-reduce-reliance-on-haskell-faces-a-critical-test-with-dijkstra",
+      "type": "news",
+      "label": "Cardano&#8217;s push to reduce reliance on Haskell faces a critical test with Dijkstra",
+      "canonicalUrl": "/news/cardano-8217-s-push-to-reduce-reliance-on-haskell-faces-a-critical-test-with-dijkstra",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:simpleswap-q3-2026-stablecoin-swap-report-where-the-rally-8217-s-money-went",
+      "type": "news",
+      "label": "SimpleSwap Q3 2026 Stablecoin Swap Report: Where the Rally&#8217;s Money Went",
+      "canonicalUrl": "/news/simpleswap-q3-2026-stablecoin-swap-report-where-the-rally-8217-s-money-went",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:sky-depositors-withdraw-54-million-usds-as-debt-repayments-add-liquidity",
+      "type": "news",
+      "label": "Sky depositors withdraw 54 million USDS as debt repayments add liquidity",
+      "canonicalUrl": "/news/sky-depositors-withdraw-54-million-usds-as-debt-repayments-add-liquidity",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:who-could-freeze-funds-in-midnight-apps-fahmi-syed-says-builders-set-the-rules",
+      "type": "news",
+      "label": "Who could freeze funds in Midnight apps? Fahmi Syed says builders set the rules",
+      "canonicalUrl": "/news/who-could-freeze-funds-in-midnight-apps-fahmi-syed-says-builders-set-the-rules",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-falls-back-below-61-000-after-a-morning-rebound",
+      "type": "news",
+      "label": "Bitcoin falls back below $61,000 after a morning rebound",
+      "canonicalUrl": "/news/bitcoin-falls-back-below-61-000-after-a-morning-rebound",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-whipsaws-around-60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
+      "type": "news",
+      "label": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+      "canonicalUrl": "/news/bitcoin-whipsaws-around-60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
+      "type": "news",
+      "label": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
+      "canonicalUrl": "/news/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s",
+      "type": "news",
+      "label": "New York judge bars Kalshi from offering sports contracts to under-21s",
+      "canonicalUrl": "/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo",
+      "type": "news",
+      "label": "Amazon enters open-weight AI race with first frontier model, Ergo",
+      "canonicalUrl": "/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:warren-buffett-billionaire-investor-and-berkshire-icon-dies-at-96",
+      "type": "news",
+      "label": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
+      "canonicalUrl": "/news/warren-buffett-billionaire-investor-and-berkshire-icon-dies-at-96",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:a-72-million-ethereum-transfer-exposes-the-limits-of-whale-tracking",
+      "type": "news",
+      "label": "A $72 Million Ethereum Transfer Exposes the Limits of Whale Tracking",
+      "canonicalUrl": "/news/a-72-million-ethereum-transfer-exposes-the-limits-of-whale-tracking",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:binance-hack-27-8-million-in-usd1-moves-recovery-unconfirmed",
+      "type": "news",
+      "label": "Binance Hack: $27.8 Million in USD1 Moves, Recovery Unconfirmed",
+      "canonicalUrl": "/news/binance-hack-27-8-million-in-usd1-moves-recovery-unconfirmed",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:xrp-price-stalls-below-1-after-futures-open-interest-falls-51",
+      "type": "news",
+      "label": "XRP Price Stalls Below $1 After Futures Open Interest Falls 51%",
+      "canonicalUrl": "/news/xrp-price-stalls-below-1-after-futures-open-interest-falls-51",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-in-401-k-a-1-shift-could-put-108-billion-in-play",
+      "type": "news",
+      "label": "Bitcoin in 401(k): A 1% Shift Could Put $108 Billion in Play",
+      "canonicalUrl": "/news/bitcoin-in-401-k-a-1-shift-could-put-108-billion-in-play",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-demand-is-331-000-btc-in-the-red-despite-rising-whale-balances",
+      "type": "news",
+      "label": "Bitcoin Demand Is 331,000 BTC in the Red Despite Rising Whale Balances",
+      "canonicalUrl": "/news/bitcoin-demand-is-331-000-btc-in-the-red-despite-rising-whale-balances",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
       "id": "newsletter:issue-1-blockchain-foundations",
       "type": "newsletter",
       "label": "The Blockchain Library Weekly — Issue #1",
@@ -134010,6 +134794,102 @@
       "type": "reference",
       "source": "base44",
       "strength": 0.5,
+      "category": "articles"
+    },
+    {
+      "from": "topic:canada-tokenization-call-claims-tests",
+      "to": "topic:what-crypto-looks-like-after-memecoins",
+      "type": "article",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:canada-tokenization-call-claims-tests",
+      "to": "topic:enterprise-blockchain-adoption-which-industries-are-moving-on-chain",
+      "type": "article",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:canada-tokenization-call-claims-tests",
+      "to": "topic:enterprise-blockchain-adoption-in-2026-the-use-cases-finally-going-mainstream",
+      "type": "article",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:canada-tokenization-call-claims-tests",
+      "to": "topic:ecb-tokenized-collateral-interoperability-product",
+      "type": "article",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:canada-tokenization-call-claims-tests",
+      "to": "glossary:collateral",
+      "type": "glossary",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:canada-tokenization-call-claims-tests",
+      "to": "glossary:proposal",
+      "type": "glossary",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:canada-tokenization-call-claims-tests",
+      "to": "glossary:tokenization",
+      "type": "glossary",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:canada-tokenization-call-claims-tests",
+      "to": "glossary:custody",
+      "type": "glossary",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:canada-tokenization-call-claims-tests",
+      "to": "glossary:settlement",
+      "type": "glossary",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:canada-tokenization-call-claims-tests",
+      "to": "glossary:auditability",
+      "type": "glossary",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:canada-tokenization-call-claims-tests",
+      "to": "author:jason-ansell",
+      "type": "reference",
+      "source": "base44",
+      "strength": 0.5,
+      "category": "articles"
+    },
+    {
+      "from": "topic:canada-tokenization-call-claims-tests",
+      "to": "research:rebuilding-canada-for-the-new-technology-order",
+      "type": "research",
+      "source": "base44",
+      "strength": 1,
       "category": "articles"
     },
     {
@@ -247408,6 +248288,72 @@
       "from": "topic:canada-ai-compute-fund-portability-not-dependence",
       "to": "topic:ai-auditors-right-to-publish-not-just-look",
       "type": "related-article",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:canada-tokenization-call-claims-tests",
+      "to": "glossary:tokenization",
+      "type": "related-glossary",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:canada-tokenization-call-claims-tests",
+      "to": "glossary:proposal",
+      "type": "related-glossary",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:canada-tokenization-call-claims-tests",
+      "to": "glossary:custody",
+      "type": "related-glossary",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:canada-tokenization-call-claims-tests",
+      "to": "glossary:auditability",
+      "type": "related-glossary",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:canada-tokenization-call-claims-tests",
+      "to": "glossary:settlement",
+      "type": "related-glossary",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:canada-tokenization-call-claims-tests",
+      "to": "glossary:collateral",
+      "type": "related-glossary",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:canada-tokenization-call-claims-tests",
+      "to": "topic:ecb-tokenized-collateral-interoperability-product",
+      "type": "related-article",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:canada-tokenization-call-claims-tests",
+      "to": "topic:enterprise-blockchain-adoption-which-industries-are-moving-on-chain",
+      "type": "related-article",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:canada-tokenization-call-claims-tests",
+      "to": "topic:enterprise-blockchain-adoption-in-2026-the-use-cases-finally-going-mainstream",
+      "type": "related-article",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:canada-tokenization-call-claims-tests",
+      "to": "topic:what-crypto-looks-like-after-memecoins",
+      "type": "related-article",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:canada-tokenization-call-claims-tests",
+      "to": "research:rebuilding-canada-for-the-new-technology-order",
+      "type": "related-research",
       "source": "embedded"
     },
     {
