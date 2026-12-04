@@ -1,0 +1,107 @@
+---
+title: "Crypto Registration Should Show Permissions, Not Just a Badge"
+description: "The UK and Canada show why “registered” is too blunt: users and builders need the exact activities, limits, custody model and exit status behind the label."
+---
+
+# Crypto Registration Should Show Permissions, Not Just a Badge
+
+The UK and Canada show why “registered” is too blunt: users and builders need the exact activities, limits, custody model and exit status behind the label.
+
+<p><strong>Opinion. Thesis:</strong> A crypto firm’s registration should never be presented as a general safety badge. It should be a precise, readable statement of which activities the firm may perform, where it may perform them, what assets it controls and what happens if those permissions narrow or disappear.</p>
+
+<p>The distinction matters now because the United Kingdom’s Financial Conduct Authority updated its crypto authorization gateway on December 1. Firms can apply for authorization or vary existing permissions before a new regime expected to begin on October 25, 2027. The FCA is explicit that anti-money-laundering registration does not automatically convert into authorization under the broader regime. A firm needs permission for the regulated activities it actually plans to perform.</p>
+
+<p>That is the right regulatory architecture. But the public-facing version of regulation must be equally precise. If a product reduces all of that work to a green “regulated” badge, customers and procurement teams are left with a conclusion the underlying record does not support.</p>
+
+<h2>Permission is activity-specific</h2>
+
+<p>The FCA lists separate regulated activities for stablecoin issuance, safeguarding cryptoassets, arranging safeguarding, operating a trading platform, dealing as principal or agent, arranging transactions and staking. Existing financial firms must vary their permissions when they add covered crypto activities. Firms registered only under money-laundering rules must apply under the new framework rather than assume that an older status follows them into it.</p>
+
+<p>The gateway data also illustrates why application status is not authorization. As of November 30, the FCA reported three authorization applications and four applications to vary permission since the window opened on September 30. It reported no determined authorizations or variations. Those numbers describe a pipeline, not approved firms.</p>
+
+<p>The same problem appears in Canada when a simple list is read too quickly. The Canadian Securities Administrators’ authorized-platform page includes crypto trading platforms, crypto-backed lending platforms, immediate-delivery value-referenced-asset platforms and an exempt marketplace and clearing agency. Some entries are limited to particular provinces. One entry is explicitly subject to terms requiring the wind-down of registrable business. Many link to amended decisions, exemptions or additional conditions.</p>
+
+<p>Those differences are not fine print. They define what the firm is, what it can offer and which protections may apply.</p>
+
+<h2>Registration does not approve every asset or promise</h2>
+
+<p>Canada’s treatment of value-referenced crypto assets makes the boundary even clearer. The CSA says that an issuer undertaking does not mean the regulator approves the token, endorses its safety or confirms full compliance with securities law. A trading platform still has its own know-your-product and other obligations.</p>
+
+<p>The Bank of Canada’s stablecoin role will add another layer. Its published mandate focuses on non-bank issuers: registration, reserve quality, redemption at par, risk monitoring and enforcement. That supervision addresses the issuer’s promise. It does not automatically answer whether a wallet, exchange, lending product or payment service is permitted to perform every activity around the asset.</p>
+
+<p>This follows the role-based framework in my earlier analysis of <a href="https://jasonansell.ca/article/canada-stablecoin-framework-three-compliance-layers">Canada’s three stablecoin compliance layers</a>. The legal status of the asset, issuer and intermediary must be evaluated separately.</p>
+
+<h2>A useful registry should expose a permission matrix</h2>
+
+<p>Regulators already publish many of the underlying decisions. The missing product layer is a standardized summary that people and software can use without translating a stack of legal documents. Every public crypto registration record should expose at least:</p>
+
+<ul>
+<li><strong>Legal entity and jurisdiction:</strong> the entity holding the permission and the provinces, states or countries where it applies.</li>
+<li><strong>Permitted activities:</strong> trading, custody, lending, staking, issuance, payments or arranging transactions, listed separately.</li>
+<li><strong>Asset and customer scope:</strong> relevant asset classes, retail or institutional limits, and material product restrictions.</li>
+<li><strong>Custody and safeguarding:</strong> who controls customer assets, whether third-party custodians are used and which segregation rules apply.</li>
+<li><strong>Status and effective dates:</strong> application, authorized, conditional, transitional, suspended, restricted or winding down.</li>
+<li><strong>Exit and redress:</strong> what happens to customer assets and contracts if permission is refused, withdrawn or narrowed, plus the applicable complaint route.</li>
+</ul>
+
+<p>That summary should be available as structured data as well as a human-readable page. Wallets, exchanges and business procurement systems could then check permissions during onboarding, geofence products correctly and react when a condition changes. A dated PDF may remain the legal authority, but it should not be the only format that product teams can operationalize.</p>
+
+<h2>Builders should treat permission as live product state</h2>
+
+<p>A compliance review completed at launch is not enough. Permissions can be amended, territorial coverage can change and a firm can enter a transitional or wind-down state. Products should therefore keep a versioned map between each customer-facing feature and the permission that supports it.</p>
+
+<p>If staking depends on one authorization and custody on another, the interface should not merge them into a single trust claim. If a provider can service existing contracts during a transition but cannot accept new ones, onboarding must change. If an asset’s issuer has made an undertaking, the product should not transform that fact into a regulator-approved label.</p>
+
+<p>For readers and business buyers, the practical question is not “Is this company regulated?” It is “Which entity is allowed to do this specific thing for me, here, today—and what is the exit plan if that changes?”</p>
+
+<h2>Limits and what would change this opinion</h2>
+
+<p>Regulatory systems differ, and neither the UK nor Canadian framework can be reduced to one universal data model. Public registers also cannot replace legal decisions, professional advice or a firm’s own disclosures. Some conditions may be confidential or too case-specific for a short summary.</p>
+
+<p>This opinion would change if consolidated registers consistently exposed current permissions, restrictions and transition status in standardized structured formats, and if major crypto products surfaced those details at the point of use. Until then, “registered” is a starting point for due diligence—not a product-safety conclusion.</p>
+
+<p><strong>Disclosure:</strong> Jason Ansell is Co-Founder of Vector Smart Chain and writes about blockchain and digital assets. VSC is not evidence for this opinion, and no relationship with the FCA, CSA, Bank of Canada or any listed firm is implied. This article is not legal or investment advice.</p>
+
+<h2>Sources</h2>
+
+<ul>
+<li><a href="https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation">UK Financial Conduct Authority, new cryptoasset regulatory regime</a>, updated December 1, 2026.</li>
+<li><a href="https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/how-gateway-will-operate">UK Financial Conduct Authority, how the authorization gateway will operate</a>, updated December 1, 2026; data through November 30.</li>
+<li><a href="https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/fsma-handbook">UK Financial Conduct Authority, regulated cryptoasset activities under FSMA</a>, updated September 16, 2026.</li>
+<li><a href="https://www.securities-administrators.ca/crypto-platforms-regulation-and-enforcement-actions/crypto-platforms-authorized-to-do-business-with-canadians/">Canadian Securities Administrators, platforms authorized to do business with Canadians</a>, updated November 20, 2026.</li>
+<li><a href="https://www.securities-administrators.ca/crypto-platforms-regulation-and-enforcement-actions/crypto-undertakings/">Canadian Securities Administrators, crypto undertakings</a>, updated November 4, 2026.</li>
+<li><a href="https://www.bankofcanada.ca/regulatory-oversight/stablecoins/">Bank of Canada, stablecoin supervision responsibilities</a>, accessed December 4, 2026.</li>
+</ul>
+
+## Key takeaways
+
+- Crypto registration should reflect specific authorized activities rather than acting as a generic safety badge.
+- Regulators must provide standardized, machine-readable permission matrices for better clarity and system integration.
+- Users and procurement teams require transparency regarding custody models, asset scope, and regulatory exit conditions.
+- Compliance should be treated as a live product state, mapping specific app features to current regulatory permissions.
+
+## Sources
+
+- [Jason Ansell](https://jasonansell.ca/article/crypto-registration-permissions-not-badge)
+## Related knowledge
+
+- [AI-Based Crypto Tokens: The Illusion of Decentralized AI?](/generated/v2/research/ai-based-crypto-tokens-the-illusion-of-decentralized-ai) — research
+- [AI-Based Crypto Tokens: The Illusion of Decentralized AI?](/generated/v2/research/ai-based-crypto-tokens-the-illusion-of-decentralized-ai) — related-research
+- [Bank AI Risk Tiers Should Measure Agency, Not Intelligence](/generated/v2/topics/bank-ai-risk-tiers-agency-not-intelligence) — article
+- [Bank AI Risk Tiers Should Measure Agency, Not Intelligence](/generated/v2/topics/bank-ai-risk-tiers-agency-not-intelligence) — related-article
+- [Canada’s Stablecoin Framework Has Three Compliance Layers](/generated/v2/topics/canada-stablecoin-framework-three-compliance-layers) — article
+- [Canada’s Stablecoin Framework Has Three Compliance Layers](/generated/v2/topics/canada-stablecoin-framework-three-compliance-layers) — related-article
+- [Crypto Custody Rules Should Test Recovery, Not Just Key Control](/generated/v2/topics/crypto-custody-rules-recovery-not-key-control) — article
+- [Crypto Custody Rules Should Test Recovery, Not Just Key Control](/generated/v2/topics/crypto-custody-rules-recovery-not-key-control) — related-article
+- [Crypto Scam Warnings Should Be Measured by Decisions, Not Engagement](/generated/v2/topics/crypto-scam-warnings-behaviour-not-engagement) — article
+- [Crypto Scam Warnings Should Be Measured by Decisions, Not Engagement](/generated/v2/topics/crypto-scam-warnings-behaviour-not-engagement) — related-article
+- [Custody](/generated/v2/glossary/custody) — glossary
+- [Custody](/generated/v2/glossary/custody) — related-glossary
+- [Lending](/generated/v2/glossary/lending) — glossary
+- [Lending](/generated/v2/glossary/lending) — related-glossary
+- [Redemption](/generated/v2/glossary/redemption) — glossary
+- [Redemption](/generated/v2/glossary/redemption) — related-glossary
+
+---
+
+**Canonical knowledge ID:** `topic:crypto-registration-permissions-not-badge`

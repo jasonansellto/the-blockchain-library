@@ -1,6 +1,6 @@
 {
   "version": "2.0.1",
-  "buildId": "f9e174ca82a7d3cb",
+  "buildId": "2cdf51b8b85dcf37",
   "nodes": [
     {
       "id": "glossary:blockchain",
@@ -11680,6 +11680,14 @@
       "label": "Canada’s AI Cyber Warning Makes Patch Latency a Business Metric",
       "canonicalUrl": "/topics/ai-cyber-patch-latency-business-metric",
       "categoryId": "6a4cfe7ce8ddbcb85df987d4",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "topic:crypto-registration-permissions-not-badge",
+      "type": "topic",
+      "label": "Crypto Registration Should Show Permissions, Not Just a Badge",
+      "canonicalUrl": "/topics/crypto-registration-permissions-not-badge",
+      "categoryId": "6a4cfe7ce8ddbcb85df987d1",
       "difficulty": "intermediate"
     },
     {
@@ -84707,6 +84715,614 @@
       "difficulty": null
     },
     {
+      "id": "news:bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+      "type": "news",
+      "label": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+      "canonicalUrl": "/news/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
+      "type": "news",
+      "label": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
+      "canonicalUrl": "/news/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoins-quantum-fears-are-getting-ahead-of-the-evidence-longtime-cypherpunk-jameson-lopp",
+      "type": "news",
+      "label": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
+      "canonicalUrl": "/news/bitcoins-quantum-fears-are-getting-ahead-of-the-evidence-longtime-cypherpunk-jameson-lopp",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:saylors-strategy-has-the-cash-to-survive-bitcoins-plunge-but-the-real-test-comes-in-september-2027",
+      "type": "news",
+      "label": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
+      "canonicalUrl": "/news/saylors-strategy-has-the-cash-to-survive-bitcoins-plunge-but-the-real-test-comes-in-september-2027",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:sequoia-backs-new-crypto-trading-tech-platform-twilight",
+      "type": "news",
+      "label": "Sequoia backs new crypto trading tech platform Twilight",
+      "canonicalUrl": "/news/sequoia-backs-new-crypto-trading-tech-platform-twilight",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+      "type": "news",
+      "label": "Polygon brings payments to rival Base, even though its POL token gets no fees",
+      "canonicalUrl": "/news/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:as-bitcoin-wilts-theres-one-crypto-market-sector-thats-forging-ahead",
+      "type": "news",
+      "label": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
+      "canonicalUrl": "/news/as-bitcoin-wilts-theres-one-crypto-market-sector-thats-forging-ahead",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:zcash-moves-closer-to-quantum-safe-transactions-with-new-upgrade-targeted-in-weeks",
+      "type": "news",
+      "label": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
+      "canonicalUrl": "/news/zcash-moves-closer-to-quantum-safe-transactions-with-new-upgrade-targeted-in-weeks",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+      "type": "news",
+      "label": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
+      "canonicalUrl": "/news/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:south-korea-delays-crypto-income-tax-for-fourth-time",
+      "type": "news",
+      "label": "South Korea delays crypto income tax for fourth time",
+      "canonicalUrl": "/news/south-korea-delays-crypto-income-tax-for-fourth-time",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-bounces-8-from-50-7k-low-as-analyst-lays-out-key-support-levels",
+      "type": "news",
+      "label": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
+      "canonicalUrl": "/news/bitcoin-bounces-8-from-50-7k-low-as-analyst-lays-out-key-support-levels",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:sky-co-founder-resigns-as-foundation-director-after-liquidity-crunch",
+      "type": "news",
+      "label": "Sky co-founder resigns as foundation director after liquidity crunch",
+      "canonicalUrl": "/news/sky-co-founder-resigns-as-foundation-director-after-liquidity-crunch",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:crypto-teams-set-timelines-for-quantum-defenses-after-nsa-warning",
+      "type": "news",
+      "label": "Crypto teams set timelines for quantum defenses after NSA warning",
+      "canonicalUrl": "/news/crypto-teams-set-timelines-for-quantum-defenses-after-nsa-warning",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-falls-to-28-month-low-of-52k-on-quantum-ai-security-fears",
+      "type": "news",
+      "label": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
+      "canonicalUrl": "/news/bitcoin-falls-to-28-month-low-of-52k-on-quantum-ai-security-fears",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:quantum-fears-flare-as-800-btc-moves-after-nearly-17-years-of-dormancy",
+      "type": "news",
+      "label": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy",
+      "canonicalUrl": "/news/quantum-fears-flare-as-800-btc-moves-after-nearly-17-years-of-dormancy",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:zcash-targets-january-for-quantum-resistant-public-payments",
+      "type": "news",
+      "label": "Zcash Targets January for Quantum-Resistant Public Payments",
+      "canonicalUrl": "/news/zcash-targets-january-for-quantum-resistant-public-payments",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:next-technology-sells-76-6-million-in-bitcoin-to-fund-its-ai-ambitions",
+      "type": "news",
+      "label": "Next Technology Sells $76.6 Million in Bitcoin to Fund Its AI Ambitions",
+      "canonicalUrl": "/news/next-technology-sells-76-6-million-in-bitcoin-to-fund-its-ai-ambitions",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-price-prediction-2027-could-btc-fall-below-50-000",
+      "type": "news",
+      "label": "Bitcoin Price Prediction 2027: Could BTC Fall Below $50,000?",
+      "canonicalUrl": "/news/bitcoin-price-prediction-2027-could-btc-fall-below-50-000",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:solanas-quantum-security-plan-targets-march-2027-the-wallet-test",
+      "type": "news",
+      "label": "Solana’s Quantum Security Plan Targets March 2027: The Wallet Test",
+      "canonicalUrl": "/news/solanas-quantum-security-plan-targets-march-2027-the-wallet-test",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-wallet-recovery-could-become-easier-without-changing-a-single-network-rule",
+      "type": "news",
+      "label": "Bitcoin wallet recovery could become easier without changing a single network rule",
+      "canonicalUrl": "/news/bitcoin-wallet-recovery-could-become-easier-without-changing-a-single-network-rule",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:fdic-chair-asks-who-pays-to-wind-down-an-uninsured-bank-that-issues-stablecoins",
+      "type": "news",
+      "label": "FDIC chair asks who pays to wind down an uninsured bank that issues stablecoins",
+      "canonicalUrl": "/news/fdic-chair-asks-who-pays-to-wind-down-an-uninsured-bank-that-issues-stablecoins",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:cme-bitcoin-futures-open-interest-hit-a-three-year-low-as-offshore-positions-swelled",
+      "type": "news",
+      "label": "CME Bitcoin futures open interest hit a three-year low as offshore positions swelled",
+      "canonicalUrl": "/news/cme-bitcoin-futures-open-interest-hit-a-three-year-low-as-offshore-positions-swelled",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:why-a-stronger-yen-could-put-pressure-on-bitcoin",
+      "type": "news",
+      "label": "Why a stronger yen could put pressure on Bitcoin",
+      "canonicalUrl": "/news/why-a-stronger-yen-could-put-pressure-on-bitcoin",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-just-hit-a-price-level-where-previous-bear-markets-lasted-for-months",
+      "type": "news",
+      "label": "Bitcoin just hit a price level where previous bear markets lasted for months",
+      "canonicalUrl": "/news/bitcoin-just-hit-a-price-level-where-previous-bear-markets-lasted-for-months",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:four-years-after-ftx-collapsed-alameda-8217-s-former-ceo-has-a-new-game-to-sell",
+      "type": "news",
+      "label": "Four years after FTX collapsed, Alameda&#8217;s former CEO has a new game to sell",
+      "canonicalUrl": "/news/four-years-after-ftx-collapsed-alameda-8217-s-former-ceo-has-a-new-game-to-sell",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-core-developers-promise-quantum-fix-proposals-by-end-of-january-2027",
+      "type": "news",
+      "label": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+      "canonicalUrl": "/news/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-of-january-2027",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+      "type": "news",
+      "label": "CFTC proposes new protections for retail investors as it embraces prediction markets",
+      "canonicalUrl": "/news/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express",
+      "type": "news",
+      "label": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+      "canonicalUrl": "/news/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:upbit-parent-co-founder-tenders-resignation-over-regulatory-hurdles",
+      "type": "news",
+      "label": "Upbit parent co-founder tenders resignation over regulatory hurdles",
+      "canonicalUrl": "/news/upbit-parent-co-founder-tenders-resignation-over-regulatory-hurdles",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:strk-jumps-over-40-as-starknet-unveils-quantum-resistant-l1-plans-adds-nikita-bier",
+      "type": "news",
+      "label": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
+      "canonicalUrl": "/news/strk-jumps-over-40-as-starknet-unveils-quantum-resistant-l1-plans-adds-nikita-bier",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:coinbase-declares-code-red-as-quantum-fears-could-reshape-crypto-investing",
+      "type": "news",
+      "label": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
+      "canonicalUrl": "/news/coinbase-declares-code-red-as-quantum-fears-could-reshape-crypto-investing",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:nvidia-ceo-tells-senate-he-believes-companys-chips-are-being-smuggled-to-china",
+      "type": "news",
+      "label": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
+      "canonicalUrl": "/news/nvidia-ceo-tells-senate-he-believes-companys-chips-are-being-smuggled-to-china",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:crypto-stocks-plunge-as-cybersecurity-shares-rally-on-ai-security-fears",
+      "type": "news",
+      "label": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
+      "canonicalUrl": "/news/crypto-stocks-plunge-as-cybersecurity-shares-rally-on-ai-security-fears",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:trump-media-reveals-bitcoin-loan-terms-as-sell-off-pressures-collateral",
+      "type": "news",
+      "label": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
+      "canonicalUrl": "/news/trump-media-reveals-bitcoin-loan-terms-as-sell-off-pressures-collateral",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:who-gets-paid-when-stablecoins-reach-jamaica",
+      "type": "news",
+      "label": "Who gets paid when stablecoins reach Jamaica?",
+      "canonicalUrl": "/news/who-gets-paid-when-stablecoins-reach-jamaica",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:ripple-makes-xrp-ledgers-quantum-defenses-a-2027-priority-after-u-s-warning",
+      "type": "news",
+      "label": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
+      "canonicalUrl": "/news/ripple-makes-xrp-ledgers-quantum-defenses-a-2027-priority-after-u-s-warning",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:japans-metaplanet-may-sell-400-million-bitcoin-abandons-100-000-btc-target",
+      "type": "news",
+      "label": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+      "canonicalUrl": "/news/japans-metaplanet-may-sell-400-million-bitcoin-abandons-100-000-btc-target",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:satoshi-era-bitcoin-awakenings-hit-2-3k-btc-amid-cryptographic-war-mode",
+      "type": "news",
+      "label": "Satoshi-era Bitcoin awakenings hit 2.3K BTC amid ‘cryptographic war mode’",
+      "canonicalUrl": "/news/satoshi-era-bitcoin-awakenings-hit-2-3k-btc-amid-cryptographic-war-mode",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:trump-signs-law-making-data-centers-pay-their-own-grid-costs",
+      "type": "news",
+      "label": "Trump signs law making data centers pay their own grid costs",
+      "canonicalUrl": "/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-whale-moves-25-5-million-to-binance-with-14m-in-paper-losses",
+      "type": "news",
+      "label": "Bitcoin Whale Moves $25.5 Million to Binance With $14M in Paper Losses",
+      "canonicalUrl": "/news/bitcoin-whale-moves-25-5-million-to-binance-with-14m-in-paper-losses",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:coinbases-quantum-code-red-can-it-protect-12-of-bitcoins-supply",
+      "type": "news",
+      "label": "Coinbase’s Quantum ‘Code Red’: Can It Protect 12% of Bitcoin’s Supply?",
+      "canonicalUrl": "/news/coinbases-quantum-code-red-can-it-protect-12-of-bitcoins-supply",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:lido-co-founder-linked-to-59-million-in-steth-transfers",
+      "type": "news",
+      "label": "Lido Co-Founder Linked to $59 Million in stETH Transfers",
+      "canonicalUrl": "/news/lido-co-founder-linked-to-59-million-in-steth-transfers",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:starknet-price-pulls-back-23-the-quantum-bet-behind-strk",
+      "type": "news",
+      "label": "Starknet Price Pulls Back 23%: The Quantum Bet Behind STRK",
+      "canonicalUrl": "/news/starknet-price-pulls-back-23-the-quantum-bet-behind-strk",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-miners-could-get-cheaper-access-to-the-us-power-grid-by-agreeing-to-shut-down-when-needed",
+      "type": "news",
+      "label": "Bitcoin miners could get cheaper access to the US power grid by agreeing to shut down when needed",
+      "canonicalUrl": "/news/bitcoin-miners-could-get-cheaper-access-to-the-us-power-grid-by-agreeing-to-shut-down-when-needed",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:south-korea-delays-its-22-crypto-tax-until-2029-but-transaction-reporting-starts-in-2027",
+      "type": "news",
+      "label": "South Korea delays its 22% crypto tax until 2029 but transaction reporting starts in 2027",
+      "canonicalUrl": "/news/south-korea-delays-its-22-crypto-tax-until-2029-but-transaction-reporting-starts-in-2027",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:apechain-remains-halted-nearly-24-hours-after-exploit-as-kucoin-suspends-apecoin-transfers",
+      "type": "news",
+      "label": "ApeChain remains halted nearly 24 hours after exploit as KuCoin suspends ApeCoin transfers",
+      "canonicalUrl": "/news/apechain-remains-halted-nearly-24-hours-after-exploit-as-kucoin-suspends-apecoin-transfers",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:xrp-falls-to-0-85-as-ripplex-engineering-chief-calls-for-faster-quantum-defenses",
+      "type": "news",
+      "label": "XRP falls to $0.85 as RippleX engineering chief calls for faster quantum defenses",
+      "canonicalUrl": "/news/xrp-falls-to-0-85-as-ripplex-engineering-chief-calls-for-faster-quantum-defenses",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoins-next-confidence-boost-could-come-from-ai-companies-revealing-which-attacks-failed",
+      "type": "news",
+      "label": "Bitcoin’s next confidence boost could come from AI companies revealing which attacks failed",
+      "canonicalUrl": "/news/bitcoins-next-confidence-boost-could-come-from-ai-companies-revealing-which-attacks-failed",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-untouched-since-2009-moves-one-day-after-nsa-quantum-security-warning",
+      "type": "news",
+      "label": "Bitcoin untouched since 2009 moves one day after NSA quantum security warning",
+      "canonicalUrl": "/news/bitcoin-untouched-since-2009-moves-one-day-after-nsa-quantum-security-warning",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:an-iphone-with-12-gb-of-ram-handled-an-ai-workload-spanning-69-5-gb-of-data",
+      "type": "news",
+      "label": "An iPhone with 12 GB of RAM handled an AI workload spanning 69.5 GB of data",
+      "canonicalUrl": "/news/an-iphone-with-12-gb-of-ram-handled-an-ai-workload-spanning-69-5-gb-of-data",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:blackrocks-bitcoin-etf-trades-3-7-billion-in-one-hour-as-bitcoin-crashes-to-a-two-year-low",
+      "type": "news",
+      "label": "BlackRock’s Bitcoin ETF trades $3.7 billion in one hour as Bitcoin crashes to a two-year low",
+      "canonicalUrl": "/news/blackrocks-bitcoin-etf-trades-3-7-billion-in-one-hour-as-bitcoin-crashes-to-a-two-year-low",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:nevis-wants-to-give-crypto-finance-a-privilege-traditional-banks-would-not-have",
+      "type": "news",
+      "label": "Nevis wants to give crypto finance a privilege traditional banks would not have",
+      "canonicalUrl": "/news/nevis-wants-to-give-crypto-finance-a-privilege-traditional-banks-would-not-have",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:ethereum-and-solana-accelerate-quantum-security-upgrades-as-bitcoin-faces-a-tougher-choice",
+      "type": "news",
+      "label": "Ethereum and Solana accelerate quantum security upgrades as Bitcoin faces a tougher choice",
+      "canonicalUrl": "/news/ethereum-and-solana-accelerate-quantum-security-upgrades-as-bitcoin-faces-a-tougher-choice",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-price-tags-50k-as-developers-pledge-january-quantum-proposals",
+      "type": "news",
+      "label": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
+      "canonicalUrl": "/news/bitcoin-price-tags-50k-as-developers-pledge-january-quantum-proposals",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:hardware-wallet-implants-may-share-a-source-mark-karpele-s-says",
+      "type": "news",
+      "label": "Hardware wallet implants may share a source, Mark Karpelès says",
+      "canonicalUrl": "/news/hardware-wallet-implants-may-share-a-source-mark-karpele-s-says",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:metaplanet-drops-100k-bitcoin-target-may-sell-about-15-of-holdings",
+      "type": "news",
+      "label": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+      "canonicalUrl": "/news/metaplanet-drops-100k-bitcoin-target-may-sell-about-15-of-holdings",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:ethereums-next-post-quantum-test-puts-65-536-validators-on-the-clock",
+      "type": "news",
+      "label": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
+      "canonicalUrl": "/news/ethereums-next-post-quantum-test-puts-65-536-validators-on-the-clock",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bnb-chains-quantum-resistance-plan-targets-january-2027",
+      "type": "news",
+      "label": "BNB Chain’s Quantum Resistance Plan Targets January 2027",
+      "canonicalUrl": "/news/bnb-chains-quantum-resistance-plan-targets-january-2027",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-vs-nvidia-can-btc-win-back-investors-in-2027",
+      "type": "news",
+      "label": "Bitcoin vs Nvidia: Can BTC Win Back Investors in 2027?",
+      "canonicalUrl": "/news/bitcoin-vs-nvidia-can-btc-win-back-investors-in-2027",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:zcash-price-breaks-above-900-7-79-million-in-wallet-transfers-reported",
+      "type": "news",
+      "label": "Zcash Price Breaks Above $900, $7.79 Million in Wallet Transfers Reported",
+      "canonicalUrl": "/news/zcash-price-breaks-above-900-7-79-million-in-wallet-transfers-reported",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-price-crashes-below-51-000-with-40-billion-still-in-futures",
+      "type": "news",
+      "label": "Bitcoin Price Crashes Below $51,000, With $40 Billion Still in Futures",
+      "canonicalUrl": "/news/bitcoin-price-crashes-below-51-000-with-40-billion-still-in-futures",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:espresso-clocks-17-second-average-in-quantum-resistant-bitcoin-test",
+      "type": "news",
+      "label": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+      "canonicalUrl": "/news/espresso-clocks-17-second-average-in-quantum-resistant-bitcoin-test",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:hyperliquids-post-quantum-technical-proposal-expected-in-q1-2027",
+      "type": "news",
+      "label": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
+      "canonicalUrl": "/news/hyperliquids-post-quantum-technical-proposal-expected-in-q1-2027",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:blackrock-says-l2-fee-sharing-may-improve-ether-value-accrual",
+      "type": "news",
+      "label": "BlackRock says L2 fee sharing may improve Ether value accrual",
+      "canonicalUrl": "/news/blackrock-says-l2-fee-sharing-may-improve-ether-value-accrual",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:gemini-eyes-switch-to-amazon-after-cloudflare-ceos-crypto-warning",
+      "type": "news",
+      "label": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
+      "canonicalUrl": "/news/gemini-eyes-switch-to-amazon-after-cloudflare-ceos-crypto-warning",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:dogecoin-price-prediction-can-doge-hold-above-0-05",
+      "type": "news",
+      "label": "Dogecoin Price Prediction: Can DOGE Hold Above $0.05?",
+      "canonicalUrl": "/news/dogecoin-price-prediction-can-doge-hold-above-0-05",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:hyperliquids-748-million-revenue-beats-ethereum-solana-and-bnb-chain-combined",
+      "type": "news",
+      "label": "Hyperliquid’s $748 Million Revenue Beats Ethereum, Solana and BNB Chain Combined",
+      "canonicalUrl": "/news/hyperliquids-748-million-revenue-beats-ethereum-solana-and-bnb-chain-combined",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-fear-sinks-to-near-record-lows-but-history-shows-buying-the-panic-could-backfire",
+      "type": "news",
+      "label": "Bitcoin fear sinks to near-record lows but history shows buying the panic could backfire",
+      "canonicalUrl": "/news/bitcoin-fear-sinks-to-near-record-lows-but-history-shows-buying-the-panic-could-backfire",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-etf-investors-are-sitting-on-28-billion-in-losses-as-the-exodus-spreads-beyond-blackrock",
+      "type": "news",
+      "label": "Bitcoin ETF investors are sitting on $28 billion in losses as the exodus spreads beyond BlackRock",
+      "canonicalUrl": "/news/bitcoin-etf-investors-are-sitting-on-28-billion-in-losses-as-the-exodus-spreads-beyond-blackrock",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:ai-researchers-just-found-a-way-around-one-of-the-hidden-costs-of-building-smarter-agents",
+      "type": "news",
+      "label": "AI researchers just found a way around one of the hidden costs of building smarter agents",
+      "canonicalUrl": "/news/ai-researchers-just-found-a-way-around-one-of-the-hidden-costs-of-building-smarter-agents",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-mining-revenue-fell-short-of-the-antminer-s21s-power-bill-at-6-cents-per-kwh",
+      "type": "news",
+      "label": "Bitcoin mining revenue fell short of the Antminer S21’s power bill at 6 cents per kWh",
+      "canonicalUrl": "/news/bitcoin-mining-revenue-fell-short-of-the-antminer-s21s-power-bill-at-6-cents-per-kwh",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoins-latest-crash-may-not-have-flushed-out-as-much-speculative-positioning-as-investors-think",
+      "type": "news",
+      "label": "Bitcoin’s latest crash may not have flushed out as much speculative positioning as investors think",
+      "canonicalUrl": "/news/bitcoins-latest-crash-may-not-have-flushed-out-as-much-speculative-positioning-as-investors-think",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-investors-just-realized-their-biggest-losses-ever-and-fridays-jobs-report-could-make-things-worse",
+      "type": "news",
+      "label": "Bitcoin investors just realized their biggest losses ever and Friday’s jobs report could make things worse",
+      "canonicalUrl": "/news/bitcoin-investors-just-realized-their-biggest-losses-ever-and-fridays-jobs-report-could-make-things-worse",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:wall-street-could-pocket-millions-from-an-sec-rule-change-without-giving-investors-a-better-deal",
+      "type": "news",
+      "label": "Wall Street could pocket millions from an SEC rule change without giving investors a better deal",
+      "canonicalUrl": "/news/wall-street-could-pocket-millions-from-an-sec-rule-change-without-giving-investors-a-better-deal",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:jupiter-users-could-see-valid-swap-prices-on-solana-and-still-be-unable-to-complete-their-trades",
+      "type": "news",
+      "label": "Jupiter users could see valid swap prices on Solana and still be unable to complete their trades",
+      "canonicalUrl": "/news/jupiter-users-could-see-valid-swap-prices-on-solana-and-still-be-unable-to-complete-their-trades",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:zcashs-grants-program-could-survive-another-seven-years-after-losing-nearly-44-million-from-its-treasury",
+      "type": "news",
+      "label": "Zcash’s grants program could survive another seven years after losing nearly $44 million from its treasury",
+      "canonicalUrl": "/news/zcashs-grants-program-could-survive-another-seven-years-after-losing-nearly-44-million-from-its-treasury",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
       "id": "newsletter:issue-1-blockchain-foundations",
       "type": "newsletter",
       "label": "The Blockchain Library Weekly — Issue #1",
@@ -135751,6 +136367,102 @@
     {
       "from": "topic:ai-cyber-patch-latency-business-metric",
       "to": "research:blockchain-artificial-intelligence-the-battlefield-of-things",
+      "type": "research",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:crypto-registration-permissions-not-badge",
+      "to": "topic:canada-stablecoin-framework-three-compliance-layers",
+      "type": "article",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:crypto-registration-permissions-not-badge",
+      "to": "topic:crypto-custody-rules-recovery-not-key-control",
+      "type": "article",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:crypto-registration-permissions-not-badge",
+      "to": "topic:bank-ai-risk-tiers-agency-not-intelligence",
+      "type": "article",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:crypto-registration-permissions-not-badge",
+      "to": "topic:crypto-scam-warnings-behaviour-not-engagement",
+      "type": "article",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:crypto-registration-permissions-not-badge",
+      "to": "glossary:lending",
+      "type": "glossary",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:crypto-registration-permissions-not-badge",
+      "to": "glossary:stablecoin",
+      "type": "glossary",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:crypto-registration-permissions-not-badge",
+      "to": "glossary:staking",
+      "type": "glossary",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:crypto-registration-permissions-not-badge",
+      "to": "glossary:safety",
+      "type": "glossary",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:crypto-registration-permissions-not-badge",
+      "to": "glossary:redemption",
+      "type": "glossary",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:crypto-registration-permissions-not-badge",
+      "to": "glossary:custody",
+      "type": "glossary",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:crypto-registration-permissions-not-badge",
+      "to": "author:jason-ansell",
+      "type": "reference",
+      "source": "base44",
+      "strength": 0.5,
+      "category": "articles"
+    },
+    {
+      "from": "topic:crypto-registration-permissions-not-badge",
+      "to": "research:ai-based-crypto-tokens-the-illusion-of-decentralized-ai",
       "type": "research",
       "source": "base44",
       "strength": 1,
@@ -249259,6 +249971,72 @@
     {
       "from": "topic:ai-cyber-patch-latency-business-metric",
       "to": "research:blockchain-artificial-intelligence-the-battlefield-of-things",
+      "type": "related-research",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:crypto-registration-permissions-not-badge",
+      "to": "glossary:custody",
+      "type": "related-glossary",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:crypto-registration-permissions-not-badge",
+      "to": "glossary:stablecoin",
+      "type": "related-glossary",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:crypto-registration-permissions-not-badge",
+      "to": "glossary:lending",
+      "type": "related-glossary",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:crypto-registration-permissions-not-badge",
+      "to": "glossary:safety",
+      "type": "related-glossary",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:crypto-registration-permissions-not-badge",
+      "to": "glossary:staking",
+      "type": "related-glossary",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:crypto-registration-permissions-not-badge",
+      "to": "glossary:redemption",
+      "type": "related-glossary",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:crypto-registration-permissions-not-badge",
+      "to": "topic:bank-ai-risk-tiers-agency-not-intelligence",
+      "type": "related-article",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:crypto-registration-permissions-not-badge",
+      "to": "topic:crypto-scam-warnings-behaviour-not-engagement",
+      "type": "related-article",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:crypto-registration-permissions-not-badge",
+      "to": "topic:canada-stablecoin-framework-three-compliance-layers",
+      "type": "related-article",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:crypto-registration-permissions-not-badge",
+      "to": "topic:crypto-custody-rules-recovery-not-key-control",
+      "type": "related-article",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:crypto-registration-permissions-not-badge",
+      "to": "research:ai-based-crypto-tokens-the-illusion-of-decentralized-ai",
       "type": "related-research",
       "source": "embedded"
     },
