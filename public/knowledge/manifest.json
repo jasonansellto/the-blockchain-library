@@ -1,13 +1,13 @@
 {
   "compilerVersion": "2.0.1",
   "schemaVersion": "2.0",
-  "buildId": "22fe8fc5271f1a8c",
+  "buildId": "d58c9df8b3d3bd2e",
   "source": {
-    "exportDate": "2026-12-05T17:01:58.890Z",
+    "exportDate": "2026-12-06T17:03:27.515Z",
     "version": "1.0.0",
     "schemaVersion": "1.0"
   },
-  "generatedAt": "2026-12-05T17:01:58.890Z",
+  "generatedAt": "2026-12-06T17:03:27.515Z",
   "sourceCounts": {
     "glossary": 734,
     "articles": 744,
@@ -19,18 +19,18 @@
     "rpc": 160,
     "authors": 1,
     "categories": 86,
-    "news": 8435,
+    "news": 8461,
     "newsletters": 26
   },
   "totals": {
-    "rawObjects": 10770,
-    "canonicalObjects": 10715,
+    "rawObjects": 10796,
+    "canonicalObjects": 10741,
     "edges": 26031,
-    "searchableObjects": 10715
+    "searchableObjects": 10741
   },
   "quality": {
-    "rawObjects": 10770,
-    "canonicalObjects": 10715,
+    "rawObjects": 10796,
+    "canonicalObjects": 10741,
     "exactDuplicateRowsRemoved": 0,
     "canonicalMergeGroups": 48,
     "canonicalMergeExcessRows": 55,
@@ -39,7 +39,7 @@
     "unresolvedRelationships": 436,
     "uniqueMissingConcepts": 394,
     "selfEdgesSkipped": 21,
-    "missingSeoDescription": 8586,
+    "missingSeoDescription": 8612,
     "missingTags": 1002,
     "uncategorized": 428
   },
