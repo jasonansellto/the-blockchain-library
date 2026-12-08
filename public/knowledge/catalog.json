@@ -80927,7 +80927,9 @@
         "6a4e3a663dff3950f2d3003a",
         "6a4e3a63043258f78e08e485"
       ],
-      "related_books": [],
+      "related_books": [
+        "6a4d2b57ffbdad6912f6c04f"
+      ],
       "related_research": [
         "6a72790a88eb6a1d82cda6d4",
         "6a727ae7c3a170117f935739",
@@ -140752,6 +140754,120 @@
         {
           "title": "Jason Ansell",
           "url": "https://jasonansell.ca/article/crypto-registration-permissions-not-badge"
+        }
+      ],
+      "citation": null,
+      "health_score": 0,
+      "geo_score": 0
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 53
+    }
+  },
+  {
+    "uid": "topic:ai-transparency-product-pipeline-not-label",
+    "id": "ai-transparency-product-pipeline-not-label",
+    "type": "topic",
+    "sourceType": "articles",
+    "sourceId": "6b180e00c41a4b53a7d9495e",
+    "sourceIds": [
+      "6b180e00c41a4b53a7d9495e"
+    ],
+    "title": "AI Transparency Is Now a Product Pipeline, Not a Label",
+    "aliases": [],
+    "slug": "ai-transparency-product-pipeline-not-label",
+    "canonicalUrl": "/topics/ai-transparency-product-pipeline-not-label",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": "intermediate",
+    "categoryId": "6a4cfe7ce8ddbcb85df987d3",
+    "tags": [
+      "EU AI Act",
+      "AI transparency",
+      "synthetic media",
+      "product governance",
+      "provenance"
+    ],
+    "summary": "EU AI Act Article 50 turns disclosure into an end-to-end product pipeline: builders must preserve provenance through generation, editing and publication.",
+    "seoTitle": "Understanding EU AI Act Transparency and Article 50",
+    "seoDescription": "Learn how the EU AI Act mandates AI transparency through end-to-end production pipelines, covering machine-readable marking and human-facing disclosure.",
+    "data": {
+      "title": "AI Transparency Is Now a Product Pipeline, Not a Label",
+      "slug": "ai-transparency-product-pipeline-not-label",
+      "summary": "EU AI Act Article 50 turns disclosure into an end-to-end product pipeline: builders must preserve provenance through generation, editing and publication.",
+      "featured_image": "https://base44.app/api/apps/6aa184855ed6b34685f2f7e8/files/mp/public/6aa184855ed6b34685f2f7e8/432d85697efb642ea01b59bfe2972a54_ai-transparency-product-pipeline-not-label.jpg",
+      "body": "<p><strong>Analysis. Thesis:</strong> The EU AI Act’s transparency rules make disclosure a production pipeline, not a label added at publication. Builders need to preserve provenance from generation through editing and distribution because machine-readable marking and human-readable disclosure solve different problems.</p>\n\n<p>The timing needs precision. Article 50 has applied since August 2, 2026. December 2 did not create a new universal labelling rule; it ended a limited grace period for marking and detection obligations on generative AI systems placed on the market before August 2. On December 1, the European Commission published final guidelines clarifying which providers, deployers, outputs and exceptions are in scope.</p>\n\n<p>That combination matters for product teams. Compliance cannot be reduced to a badge beneath an image or a sentence in terms of service. It now reaches system design, export formats, editing tools, content-management systems and the point where a person first encounters the output.</p>\n\n<h2>Two transparency layers, two different jobs</h2>\n\n<p>The Commission separates obligations by role. Providers of generative systems must make synthetic audio, images, video and text machine-readable and detectable as AI-generated or manipulated, subject to the Act’s limits and exceptions. Deployers have separate duties, including clear disclosure of deepfakes and certain AI-generated public-interest text.</p>\n\n<p>A machine-readable mark helps software inspect provenance. A visible or audible label helps a person understand what they are seeing or hearing. The Commission’s Article 50 FAQ says deployers cannot rely only on embedded machine-readable marking when a deepfake disclosure is required; the disclosure must be clear by first exposure.</p>\n\n<p>That distinction closes an easy but dangerous design shortcut. Metadata that survives inside a file may never be shown by the app presenting it. A visible label can inform a person while offering nothing that downstream tools can verify. A production system needs both layers where both obligations apply.</p>\n\n<h2>The weak link is usually the handoff</h2>\n\n<p>Most generative workflows do not end at the model. An output may pass through resizing, colour correction, cropping, transcoding, a design suite, a content-management system and a social platform. Each handoff can strip metadata, flatten layers or change the file enough to break detection.</p>\n\n<p>Builders should therefore treat provenance as an end-to-end acceptance criterion:</p>\n\n<ul>\n<li><strong>At generation:</strong> record the system and version, creation time, output class and any machine-readable mark or provenance manifest.</li>\n<li><strong>During editing:</strong> preserve transformation history and distinguish standard editing from changes that materially alter meaning or authenticity.</li>\n<li><strong>At publication:</strong> apply the required human-facing disclosure in the actual interface, not only in source metadata or an admin screen.</li>\n<li><strong>After distribution:</strong> test the downloaded, recompressed and embedded versions that audiences receive, including the first-exposure experience.</li>\n</ul>\n\n<p>This is the same engineering principle behind <a href=\"https://jasonansell.ca/article/healthcare-ai-configurations-validate-workflow-not-model\">validating the whole AI workflow rather than only the model</a>. A provider can emit a compliant signal and a deployer can still lose it. A deployer can add a label and still fail to retain evidence showing how the output was produced and changed.</p>\n\n<h2>Role mapping belongs in the product specification</h2>\n\n<p>The Commission’s guidance also makes geography less reassuring than many teams assume. A provider outside the EU can be in scope when its system’s output is used in the EU. For a Canadian company selling an AI tool internationally, the useful question is not simply where the company is incorporated. It is who places the system on the EU market, who controls its use, what output reaches people in the EU and which actor can preserve or present the relevant signal.</p>\n\n<p>That calls for a role-and-handoff map before launch. The product specification should identify the provider, deployer, editor, publisher and distribution channel for each content path. Contracts should state which party supplies machine-readable marking, which party applies visible disclosure and which party keeps the evidence when content is transformed.</p>\n\n<p>This does not mean every AI-assisted output needs the same treatment. The guidelines describe exclusions and exceptions for source code, machine-to-machine output, some closed industrial uses and assistive standard editing. The FAQ also notes that public-interest text which receives substantive human review or editorial control can fall outside the deployer labelling obligation; a superficial grammar check is not the same thing.</p>\n\n<h2>A practical implementation test</h2>\n\n<p>Before calling a workflow ready, a builder should be able to answer five questions with evidence:</p>\n\n<ol>\n<li>Which Article 50 role applies at each stage, and what fact supports that classification?</li>\n<li>Which outputs are marked, which are disclosed to people and which documented exception applies to any unmarked output?</li>\n<li>Does the machine-readable signal survive the editing and delivery stack actually used in production?</li>\n<li>Does a person see or hear the required disclosure at first exposure, including in embeds, previews and reposts?</li>\n<li>Can the team reproduce the decision later from versioned logs without retaining unnecessary personal or prompt data?</li>\n</ol>\n\n<p>The Commission’s voluntary Code of Practice offers one recognized route for demonstrating compliance with the marking and labelling duties. Teams can use alternative adequate measures, but they must be ready to show why those measures work. That makes conformance testing, documented exceptions and retained evidence more valuable than a generic “AI-generated” switch.</p>\n\n<h2>Limits and what would change this assessment</h2>\n\n<p>The Commission’s guidelines are operational guidance, not a substitute for the regulation or professional legal advice. Technical standards and real-world interoperability will continue to evolve. Some content will move across several jurisdictions with different definitions, accessibility expectations and enforcement practices. A provenance manifest is also not proof that the underlying claim is true; it describes origin and handling, not factual accuracy.</p>\n\n<p>This assessment becomes more optimistic when independent tests show that interoperable marks reliably survive common export and platform transformations, and when publishing systems make visible disclosure a durable property rather than optional copy. It becomes more cautious if major distribution channels routinely remove signals, if provider and deployer responsibilities remain ambiguous in common integrations, or if equivalent measures cannot be audited consistently.</p>\n\n<p><strong>Disclosure:</strong> Jason Ansell is a co-founder of Vector Smart Chain and an author of books about blockchain and Web3. Neither VSC nor any token is evaluated or promoted in this analysis. This article is not legal or investment advice.</p>\n\n<h2>Sources</h2>\n\n<ul>\n<li><a href=\"https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations\">European Commission, Guidelines on transparency obligations for providers and deployers of certain AI systems</a>, updated December 1, 2026.</li>\n<li><a href=\"https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act\">European Commission, Transparency obligations under Article 50 of the AI Act</a>, including scope, exceptions, first-exposure disclosure and the December 2 transition date.</li>\n<li><a href=\"https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content\">European Commission, Code of Practice on Transparency of AI-generated Content</a>, final code published June 10, 2026.</li>\n<li><a href=\"https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act\">European Commission, The enforcement framework of the AI Act</a>, accessed December 7, 2026.</li>\n<li><a href=\"https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng\">Regulation (EU) 2024/1689, Artificial Intelligence Act</a>.</li>\n</ul>",
+      "toc": [],
+      "difficulty": "intermediate",
+      "reading_time": null,
+      "author_id": "6a4d2b0cf56d2579d02a65b0",
+      "author_ids": [
+        "6a4d2b0cf56d2579d02a65b0"
+      ],
+      "category_id": "6a4cfe7ce8ddbcb85df987d3",
+      "subcategory_id": null,
+      "tags": [
+        "EU AI Act",
+        "AI transparency",
+        "synthetic media",
+        "product governance",
+        "provenance"
+      ],
+      "status": "published",
+      "access_level": "public",
+      "is_featured": false,
+      "key_takeaways": [
+        "The EU AI Act mandates end-to-end provenance preservation rather than just simple labels at publication.",
+        "Article 50 requires both machine-readable technical markings and human-facing disclosures for AI-generated content.",
+        "Compliance failures often occur during content handoffs between editing tools, CMS platforms, and social channels.",
+        "Builders must map roles, document exceptions, and test workflows to ensure transparency signals survive distribution."
+      ],
+      "faq": [
+        {
+          "question": "What is the primary difference between machine-readable marking and human-readable disclosure under the EU AI Act?",
+          "answer": "Machine-readable marking allows software tools to automatically inspect and verify the provenance of AI-generated content. Conversely, human-readable disclosure is intended to provide a clear, visible or audible notification to a person at the point of first exposure to the content."
+        },
+        {
+          "question": "Are companies located outside of the EU exempt from the Article 50 transparency requirements?",
+          "answer": "No, non-EU companies are not automatically exempt if their AI systems or outputs are placed on the EU market. The requirements apply based on who controls the system's use and where the output reaches end users, regardless of where the provider is incorporated."
+        },
+        {
+          "question": "How should product teams handle AI content that undergoes multiple editing stages?",
+          "answer": "Teams should treat provenance as an end-to-end requirement that must be preserved through every step of the production pipeline. This involves ensuring metadata and disclosure signals survive processes like resizing, color correction, and recompression during the handoff between different tools and platforms."
+        }
+      ],
+      "references": [],
+      "related_articles": [
+        "6a4d775dcf234f45e6a19126",
+        "6a4d775dcf234f45e6a19139",
+        "6ade6a07e8b6e2e8978fc68c",
+        "6ade6a07e8b6e2e8978fc68f"
+      ],
+      "related_glossary": [
+        "6a4e3bd671e793a8e37a3a47",
+        "6a4e3a8fa90b360663850c39"
+      ],
+      "related_books": [],
+      "related_research": [
+        "6a504ce632ef855016e8addf",
+        "6a7276a098432705c6be184f"
+      ],
+      "related_external": [],
+      "seo_title": "Understanding EU AI Act Transparency and Article 50",
+      "seo_description": "Learn how the EU AI Act mandates AI transparency through end-to-end production pipelines, covering machine-readable marking and human-facing disclosure.",
+      "published_date": "2026-12-07",
+      "internal_id": "ja-ai-transparency-product-pipeline-not-label",
+      "og_image": null,
+      "last_reviewed": null,
+      "language": "en",
+      "visibility": "public",
+      "schema_type": null,
+      "source_links": [
+        {
+          "title": "Jason Ansell",
+          "url": "https://jasonansell.ca/article/ai-transparency-product-pipeline-not-label"
         }
       ],
       "citation": null,
@@ -560488,6 +560604,2683 @@
     "reconciliation": {
       "mergedRecords": 1,
       "canonicalSelectionScore": 11.76
+    }
+  },
+  {
+    "uid": "news:bitcoin-treasury-firms-split-on-strategy-amid-market-downturn",
+    "id": "bitcoin-treasury-firms-split-on-strategy-amid-market-downturn",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b173b943e23029cb2f1097c",
+    "sourceIds": [
+      "6b173b943e23029cb2f1097c"
+    ],
+    "title": "Bitcoin treasury firms split on strategy amid market downturn",
+    "aliases": [],
+    "slug": "bitcoin-treasury-firms-split-on-strategy-amid-market-downturn",
+    "canonicalUrl": "/news/bitcoin-treasury-firms-split-on-strategy-amid-market-downturn",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Altcoins",
+      "Blockchain",
+      "Regulation"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Bitcoin treasury firms split on strategy amid market downturn",
+      "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "pubDate": "2026-12-07T22:18:21.000Z",
+      "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992S54N8WCXVDRFG2YQQB25/gamer-memecoin-gambling-bet-risk.png",
+      "tags": [
+        "Altcoins",
+        "Blockchain",
+        "Regulation"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.96
+    }
+  },
+  {
+    "uid": "news:bank-lobby-backs-maxine-waters-bid-to-reclaim-house-committee-chair-bloomberg",
+    "id": "bank-lobby-backs-maxine-waters-bid-to-reclaim-house-committee-chair-bloomberg",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b173b943e23029cb2f1097d",
+    "sourceIds": [
+      "6b173b943e23029cb2f1097d"
+    ],
+    "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
+    "aliases": [],
+    "slug": "bank-lobby-backs-maxine-waters-bid-to-reclaim-house-committee-chair-bloomberg",
+    "canonicalUrl": "/news/bank-lobby-backs-maxine-waters-bid-to-reclaim-house-committee-chair-bloomberg",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Altcoins",
+      "Blockchain",
+      "Regulation"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
+      "link": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "pubDate": "2026-12-07T22:05:31.000Z",
+      "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M994G2KZQVADQYV32E6K8CDK/falling-tokens-capitol.png",
+      "tags": [
+        "Altcoins",
+        "Blockchain",
+        "Regulation"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.96
+    }
+  },
+  {
+    "uid": "news:bitcoin-regains-ground-as-investors-weigh-quantum-risks-fed-decision",
+    "id": "bitcoin-regains-ground-as-investors-weigh-quantum-risks-fed-decision",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b173b943e23029cb2f1097e",
+    "sourceIds": [
+      "6b173b943e23029cb2f1097e"
+    ],
+    "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+    "aliases": [],
+    "slug": "bitcoin-regains-ground-as-investors-weigh-quantum-risks-fed-decision",
+    "canonicalUrl": "/news/bitcoin-regains-ground-as-investors-weigh-quantum-risks-fed-decision",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Altcoins",
+      "Blockchain",
+      "Regulation"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+      "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "pubDate": "2026-12-07T21:21:48.000Z",
+      "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992MQ7GK67VNMY4MT68XN6Z/hi-what-determines-bitcoins-price-across-exchanges.png",
+      "tags": [
+        "Altcoins",
+        "Blockchain",
+        "Regulation"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 12.03
+    }
+  },
+  {
+    "uid": "news:kalshi-asks-supreme-court-to-hold-off-on-sports-betting-case",
+    "id": "kalshi-asks-supreme-court-to-hold-off-on-sports-betting-case",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b173b943e23029cb2f1097f",
+    "sourceIds": [
+      "6b173b943e23029cb2f1097f"
+    ],
+    "title": "Kalshi asks Supreme Court to hold off on sports betting case",
+    "aliases": [],
+    "slug": "kalshi-asks-supreme-court-to-hold-off-on-sports-betting-case",
+    "canonicalUrl": "/news/kalshi-asks-supreme-court-to-hold-off-on-sports-betting-case",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Altcoins",
+      "Blockchain",
+      "Regulation"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Kalshi asks Supreme Court to hold off on sports betting case",
+      "link": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "pubDate": "2026-12-07T20:21:25.000Z",
+      "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M990CJ47X8RFV1XWYJPWDKBM/court-vs-kalshi-2.png",
+      "tags": [
+        "Altcoins",
+        "Blockchain",
+        "Regulation"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.92
+    }
+  },
+  {
+    "uid": "news:blackrock-fidelity-back-plan-to-shield-bitcoin-from-quantum-attacks",
+    "id": "blackrock-fidelity-back-plan-to-shield-bitcoin-from-quantum-attacks",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b173b943e23029cb2f10980",
+    "sourceIds": [
+      "6b173b943e23029cb2f10980"
+    ],
+    "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+    "aliases": [],
+    "slug": "blackrock-fidelity-back-plan-to-shield-bitcoin-from-quantum-attacks",
+    "canonicalUrl": "/news/blackrock-fidelity-back-plan-to-shield-bitcoin-from-quantum-attacks",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Altcoins",
+      "Blockchain",
+      "Regulation"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+      "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "pubDate": "2026-12-07T19:56:18.000Z",
+      "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98XC10P8CHR41FRRTE9HHGC/hi-dr-reichentals-digital-future-quantum-computing.png",
+      "tags": [
+        "Altcoins",
+        "Blockchain",
+        "Regulation"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 12
+    }
+  },
+  {
+    "uid": "news:cz-urges-clear-quantum-security-deadlines-warns-of-short-term-disruption",
+    "id": "cz-urges-clear-quantum-security-deadlines-warns-of-short-term-disruption",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b173b943e23029cb2f10981",
+    "sourceIds": [
+      "6b173b943e23029cb2f10981"
+    ],
+    "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
+    "aliases": [],
+    "slug": "cz-urges-clear-quantum-security-deadlines-warns-of-short-term-disruption",
+    "canonicalUrl": "/news/cz-urges-clear-quantum-security-deadlines-warns-of-short-term-disruption",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Altcoins",
+      "Blockchain",
+      "Regulation"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
+      "link": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "pubDate": "2026-12-07T18:29:37.000Z",
+      "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V0K0DFSDYJFZE9HN903SHW/hi-the-q-day-prize-challenge-explained-can-quantum-computers-really-break-bitcoin.jpg",
+      "tags": [
+        "Altcoins",
+        "Blockchain",
+        "Regulation"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 12.09
+    }
+  },
+  {
+    "uid": "news:bitcoin-hovers-below-50k-as-tesla-stock-slides-after-spacex-merger-talks-collapse",
+    "id": "bitcoin-hovers-below-50k-as-tesla-stock-slides-after-spacex-merger-talks-collapse",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b173b943e23029cb2f10982",
+    "sourceIds": [
+      "6b173b943e23029cb2f10982"
+    ],
+    "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+    "aliases": [],
+    "slug": "bitcoin-hovers-below-50k-as-tesla-stock-slides-after-spacex-merger-talks-collapse",
+    "canonicalUrl": "/news/bitcoin-hovers-below-50k-as-tesla-stock-slides-after-spacex-merger-talks-collapse",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Altcoins",
+      "Blockchain",
+      "Regulation"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+      "link": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "pubDate": "2026-12-07T17:17:35.000Z",
+      "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98NWD44PFFMBTSD7W9P0MH1/article-covers-159187-bitcoin-fomc-reaction-btc-price-new-76-5-k-record-1280x853.webp",
+      "tags": [
+        "Altcoins",
+        "Blockchain",
+        "Regulation"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 12.13
+    }
+  },
+  {
+    "uid": "news:bitcoin-treasury-firm-sells-28-of-its-btc-to-escape-coinbase-debt",
+    "id": "bitcoin-treasury-firm-sells-28-of-its-btc-to-escape-coinbase-debt",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b173b943e23029cb2f10983",
+    "sourceIds": [
+      "6b173b943e23029cb2f10983"
+    ],
+    "title": "Bitcoin Treasury Firm Sells 28% of Its BTC to Escape Coinbase Debt",
+    "aliases": [],
+    "slug": "bitcoin-treasury-firm-sells-28-of-its-btc-to-escape-coinbase-debt",
+    "canonicalUrl": "/news/bitcoin-treasury-firm-sells-28-of-its-btc-to-escape-coinbase-debt",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Bitcoin",
+      "Mining"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Bitcoin Treasury Firm Sells 28% of Its BTC to Escape Coinbase Debt",
+      "link": "https://bitcoinist.com/bitcoin-treasury-smarter-web-coinbase-debt/",
+      "source": "Bitcoinist",
+      "pubDate": "2026-12-07T19:31:57.000Z",
+      "thumbnail": "https://bitcoinist.com/wp-content/uploads/2026/12/smarter-web-bitcoin-treasury-featured-640x360.jpg",
+      "tags": [
+        "Bitcoin",
+        "Mining"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 10.71
+    }
+  },
+  {
+    "uid": "news:coinbase-holds-165-million-xrp-what-is-it-being-used-for",
+    "id": "coinbase-holds-165-million-xrp-what-is-it-being-used-for",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b173b943e23029cb2f10984",
+    "sourceIds": [
+      "6b173b943e23029cb2f10984"
+    ],
+    "title": "Coinbase Holds 165 Million XRP. What Is It Being Used For?",
+    "aliases": [],
+    "slug": "coinbase-holds-165-million-xrp-what-is-it-being-used-for",
+    "canonicalUrl": "/news/coinbase-holds-165-million-xrp-what-is-it-being-used-for",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Bitcoin",
+      "Mining"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Coinbase Holds 165 Million XRP. What Is It Being Used For?",
+      "link": "https://bitcoinist.com/coinbase-wrapped-xrp-165-million/",
+      "source": "Bitcoinist",
+      "pubDate": "2026-12-07T17:46:50.000Z",
+      "thumbnail": "https://bitcoinist.com/wp-content/uploads/2026/12/coinbase-xrp-reserves-featured-640x360.jpg",
+      "tags": [
+        "Bitcoin",
+        "Mining"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 10.66
+    }
+  },
+  {
+    "uid": "news:bitmine-nears-5-of-ethereum-supply-projects-259m-a-year-from-staking",
+    "id": "bitmine-nears-5-of-ethereum-supply-projects-259m-a-year-from-staking",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b173b943e23029cb2f10985",
+    "sourceIds": [
+      "6b173b943e23029cb2f10985"
+    ],
+    "title": "Bitmine Nears 5% of Ethereum Supply, Projects $259M a Year From Staking",
+    "aliases": [],
+    "slug": "bitmine-nears-5-of-ethereum-supply-projects-259m-a-year-from-staking",
+    "canonicalUrl": "/news/bitmine-nears-5-of-ethereum-supply-projects-259m-a-year-from-staking",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Trading",
+      "Markets"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Bitmine Nears 5% of Ethereum Supply, Projects $259M a Year From Staking",
+      "link": "https://www.newsbtc.com/altcoin-news/bitmine-ethereum-holdings-staking/",
+      "source": "NewsBTC",
+      "pubDate": "2026-12-07T19:35:55.000Z",
+      "thumbnail": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitmine-ethereum-staking-featured-750x422.jpg",
+      "tags": [
+        "Trading",
+        "Markets"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 10.72
+    }
+  },
+  {
+    "uid": "news:usdc-could-soon-back-crypto-futures-trades-at-ice",
+    "id": "usdc-could-soon-back-crypto-futures-trades-at-ice",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b173b943e23029cb2f10986",
+    "sourceIds": [
+      "6b173b943e23029cb2f10986"
+    ],
+    "title": "USDC Could Soon Back Crypto Futures Trades at ICE",
+    "aliases": [],
+    "slug": "usdc-could-soon-back-crypto-futures-trades-at-ice",
+    "canonicalUrl": "/news/usdc-could-soon-back-crypto-futures-trades-at-ice",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Trading",
+      "Markets"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "USDC Could Soon Back Crypto Futures Trades at ICE",
+      "link": "https://www.newsbtc.com/crypto-news/ice-usdc-crypto-futures-margin/",
+      "source": "NewsBTC",
+      "pubDate": "2026-12-07T17:43:16.000Z",
+      "thumbnail": "https://www.newsbtc.com/wp-content/uploads/2026/12/ice-usdc-crypto-futures-featured-750x422.jpg",
+      "tags": [
+        "Trading",
+        "Markets"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 10.67
+    }
+  },
+  {
+    "uid": "news:nearly-1-trillion-invested-in-bitcoin-is-now-underwater-after-quantum-fears-sparked-a-historic-crash",
+    "id": "nearly-1-trillion-invested-in-bitcoin-is-now-underwater-after-quantum-fears-sparked-a-historic-crash",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b173b943e23029cb2f10987",
+    "sourceIds": [
+      "6b173b943e23029cb2f10987"
+    ],
+    "title": "Nearly $1 trillion invested in Bitcoin is now underwater after quantum fears sparked a historic crash",
+    "aliases": [],
+    "slug": "nearly-1-trillion-invested-in-bitcoin-is-now-underwater-after-quantum-fears-sparked-a-historic-crash",
+    "canonicalUrl": "/news/nearly-1-trillion-invested-in-bitcoin-is-now-underwater-after-quantum-fears-sparked-a-historic-crash",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "DeFi",
+      "NFT",
+      "Web3"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Nearly $1 trillion invested in Bitcoin is now underwater after quantum fears sparked a historic crash",
+      "link": "https://cryptoslate.com/nearly-1-trillion-invested-in-bitcoin-is-now-underwater-after-quantum-fears-sparked-a-historic-crash/",
+      "source": "CryptoSlate",
+      "pubDate": "2026-12-07T23:00:27.000Z",
+      "thumbnail": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-loss-calipers.webp",
+      "tags": [
+        "DeFi",
+        "NFT",
+        "Web3"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.86
+    }
+  },
+  {
+    "uid": "news:strategys-bitcoin-losses-briefly-exceeded-its-entire-market-value-but-saylor-keeps-buying",
+    "id": "strategys-bitcoin-losses-briefly-exceeded-its-entire-market-value-but-saylor-keeps-buying",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b173b943e23029cb2f10988",
+    "sourceIds": [
+      "6b173b943e23029cb2f10988"
+    ],
+    "title": "Strategy’s Bitcoin losses briefly exceeded its entire market value but Saylor keeps buying",
+    "aliases": [],
+    "slug": "strategys-bitcoin-losses-briefly-exceeded-its-entire-market-value-but-saylor-keeps-buying",
+    "canonicalUrl": "/news/strategys-bitcoin-losses-briefly-exceeded-its-entire-market-value-but-saylor-keeps-buying",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "DeFi",
+      "NFT",
+      "Web3"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Strategy’s Bitcoin losses briefly exceeded its entire market value but Saylor keeps buying",
+      "link": "https://cryptoslate.com/strategys-bitcoin-losses-briefly-exceeded-its-entire-market-value-but-saylor-keeps-buying/",
+      "source": "CryptoSlate",
+      "pubDate": "2026-12-07T21:40:18.000Z",
+      "thumbnail": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-loss-counterweight.webp",
+      "tags": [
+        "DeFi",
+        "NFT",
+        "Web3"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.82
+    }
+  },
+  {
+    "uid": "news:us-congressman-alleges-government-backdoors-to-encrypted-web-traffic-as-ai-labs-pause-encryption-research",
+    "id": "us-congressman-alleges-government-backdoors-to-encrypted-web-traffic-as-ai-labs-pause-encryption-research",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b173b943e23029cb2f10989",
+    "sourceIds": [
+      "6b173b943e23029cb2f10989"
+    ],
+    "title": "US congressman alleges government backdoors to encrypted web traffic as AI labs pause encryption research",
+    "aliases": [],
+    "slug": "us-congressman-alleges-government-backdoors-to-encrypted-web-traffic-as-ai-labs-pause-encryption-research",
+    "canonicalUrl": "/news/us-congressman-alleges-government-backdoors-to-encrypted-web-traffic-as-ai-labs-pause-encryption-research",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "DeFi",
+      "NFT",
+      "Web3"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "US congressman alleges government backdoors to encrypted web traffic as AI labs pause encryption research",
+      "link": "https://cryptoslate.com/us-congressman-alleges-government-backdoors-to-encrypted-web-traffic-as-ai-labs-pause-encryption-research/",
+      "source": "CryptoSlate",
+      "pubDate": "2026-12-07T20:30:21.000Z",
+      "thumbnail": "https://cryptoslate.com/wp-content/uploads/2026/12/cover.webp",
+      "tags": [
+        "DeFi",
+        "NFT",
+        "Web3"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.84
+    }
+  },
+  {
+    "uid": "news:a-50-bitcoin-transfer-has-put-polymarkets-20-million-satoshi-bet-in-limbo",
+    "id": "a-50-bitcoin-transfer-has-put-polymarkets-20-million-satoshi-bet-in-limbo",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b173b943e23029cb2f1098a",
+    "sourceIds": [
+      "6b173b943e23029cb2f1098a"
+    ],
+    "title": "A 50 Bitcoin transfer has put Polymarket’s $20 million Satoshi bet in limbo",
+    "aliases": [],
+    "slug": "a-50-bitcoin-transfer-has-put-polymarkets-20-million-satoshi-bet-in-limbo",
+    "canonicalUrl": "/news/a-50-bitcoin-transfer-has-put-polymarkets-20-million-satoshi-bet-in-limbo",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "DeFi",
+      "NFT",
+      "Web3"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "A 50 Bitcoin transfer has put Polymarket’s $20 million Satoshi bet in limbo",
+      "link": "https://cryptoslate.com/a-50-bitcoin-transfer-has-put-polymarkets-20-million-satoshi-bet-in-limbo/",
+      "source": "CryptoSlate",
+      "pubDate": "2026-12-07T19:30:16.000Z",
+      "thumbnail": "https://cryptoslate.com/wp-content/uploads/2026/12/satoshi-wallet-label.webp",
+      "tags": [
+        "DeFi",
+        "NFT",
+        "Web3"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.75
+    }
+  },
+  {
+    "uid": "news:bitcoins-biggest-problem-after-the-quantum-crash-may-no-longer-be-the-sellers",
+    "id": "bitcoins-biggest-problem-after-the-quantum-crash-may-no-longer-be-the-sellers",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b173b943e23029cb2f1098b",
+    "sourceIds": [
+      "6b173b943e23029cb2f1098b"
+    ],
+    "title": "Bitcoin’s biggest problem after the quantum crash may no longer be the sellers",
+    "aliases": [],
+    "slug": "bitcoins-biggest-problem-after-the-quantum-crash-may-no-longer-be-the-sellers",
+    "canonicalUrl": "/news/bitcoins-biggest-problem-after-the-quantum-crash-may-no-longer-be-the-sellers",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "DeFi",
+      "NFT",
+      "Web3"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Bitcoin’s biggest problem after the quantum crash may no longer be the sellers",
+      "link": "https://cryptoslate.com/bitcoins-biggest-problem-after-the-quantum-crash-may-no-longer-be-the-sellers/",
+      "source": "CryptoSlate",
+      "pubDate": "2026-12-07T18:55:03.000Z",
+      "thumbnail": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-high-wire-test-1.webp",
+      "tags": [
+        "DeFi",
+        "NFT",
+        "Web3"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.77
+    }
+  },
+  {
+    "uid": "news:the-race-to-break-bitcoins-cryptography-now-has-a-real-time-leaderboard",
+    "id": "the-race-to-break-bitcoins-cryptography-now-has-a-real-time-leaderboard",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b173b943e23029cb2f1098c",
+    "sourceIds": [
+      "6b173b943e23029cb2f1098c"
+    ],
+    "title": "The race to break Bitcoin’s cryptography now has a real time leaderboard",
+    "aliases": [],
+    "slug": "the-race-to-break-bitcoins-cryptography-now-has-a-real-time-leaderboard",
+    "canonicalUrl": "/news/the-race-to-break-bitcoins-cryptography-now-has-a-real-time-leaderboard",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "DeFi",
+      "NFT",
+      "Web3"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "The race to break Bitcoin’s cryptography now has a real time leaderboard",
+      "link": "https://cryptoslate.com/where-im-watching-the-daily-challenge-to-break-bitcoins-signature-math/",
+      "source": "CryptoSlate",
+      "pubDate": "2026-12-07T18:25:59.000Z",
+      "thumbnail": "https://cryptoslate.com/wp-content/uploads/2026/12/ecdlp-cover.webp",
+      "tags": [
+        "DeFi",
+        "NFT",
+        "Web3"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.72
+    }
+  },
+  {
+    "uid": "news:bitcoin-rebounded-nearly-13-during-nasdaqs-49-hour-weekend-closure",
+    "id": "bitcoin-rebounded-nearly-13-during-nasdaqs-49-hour-weekend-closure",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b173b943e23029cb2f1098d",
+    "sourceIds": [
+      "6b173b943e23029cb2f1098d"
+    ],
+    "title": "Bitcoin rebounded nearly 13% during Nasdaq’s 49-hour weekend closure",
+    "aliases": [],
+    "slug": "bitcoin-rebounded-nearly-13-during-nasdaqs-49-hour-weekend-closure",
+    "canonicalUrl": "/news/bitcoin-rebounded-nearly-13-during-nasdaqs-49-hour-weekend-closure",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "DeFi",
+      "NFT",
+      "Web3"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Bitcoin rebounded nearly 13% during Nasdaq’s 49-hour weekend closure",
+      "link": "https://cryptoslate.com/bitcoin-rebounded-nearly-13-during-nasdaqs-49-hour-weekend-closure/",
+      "source": "CryptoSlate",
+      "pubDate": "2026-12-07T17:20:45.000Z",
+      "thumbnail": "https://cryptoslate.com/wp-content/uploads/2026/12/nasdaq-trading-gap.webp",
+      "tags": [
+        "DeFi",
+        "NFT",
+        "Web3"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.72
+    }
+  },
+  {
+    "uid": "news:tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap",
+    "id": "tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b178f77e0b9c4d282d498f5",
+    "sourceIds": [
+      "6b178f77e0b9c4d282d498f5"
+    ],
+    "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
+    "aliases": [],
+    "slug": "tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap",
+    "canonicalUrl": "/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Altcoins",
+      "Blockchain",
+      "Regulation"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
+      "link": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "pubDate": "2026-12-08T03:22:43.000Z",
+      "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99SQKW2B01FAPKZ43N1XWPH/hi-an-overview-of-post-quantum-threats-to-pow-cryptocurrencies.jpg",
+      "tags": [
+        "Altcoins",
+        "Blockchain",
+        "Regulation"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 12.04
+    }
+  },
+  {
+    "uid": "news:tornado-cash-bleeds-44m-after-ethereums-cryptography-warning",
+    "id": "tornado-cash-bleeds-44m-after-ethereums-cryptography-warning",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b178f77e0b9c4d282d498f6",
+    "sourceIds": [
+      "6b178f77e0b9c4d282d498f6"
+    ],
+    "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+    "aliases": [],
+    "slug": "tornado-cash-bleeds-44m-after-ethereums-cryptography-warning",
+    "canonicalUrl": "/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Altcoins",
+      "Blockchain",
+      "Regulation"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+      "link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "pubDate": "2026-12-08T00:57:41.000Z",
+      "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99HDENJ3AN52ZBH88DGKVA9/hi-tornado-cash-is-the-latest-chapter-in-the-war-against-encryption.jpg",
+      "tags": [
+        "Altcoins",
+        "Blockchain",
+        "Regulation"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 12.04
+    }
+  },
+  {
+    "uid": "news:bitcoin-and-xrp-traders-down-over-30-can-the-crypto-market-recover",
+    "id": "bitcoin-and-xrp-traders-down-over-30-can-the-crypto-market-recover",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b178f77e0b9c4d282d498f7",
+    "sourceIds": [
+      "6b178f77e0b9c4d282d498f7"
+    ],
+    "title": "Bitcoin and XRP Traders Down Over 30%. Can the Crypto Market Recover?",
+    "aliases": [],
+    "slug": "bitcoin-and-xrp-traders-down-over-30-can-the-crypto-market-recover",
+    "canonicalUrl": "/news/bitcoin-and-xrp-traders-down-over-30-can-the-crypto-market-recover",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Bitcoin",
+      "Mining"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Bitcoin and XRP Traders Down Over 30%. Can the Crypto Market Recover?",
+      "link": "https://bitcoinist.com/crypto-market-recovery-bitcoin-xrp-trader-losses/",
+      "source": "Bitcoinist",
+      "pubDate": "2026-12-08T04:40:25.000Z",
+      "thumbnail": "https://bitcoinist.com/wp-content/uploads/2026/12/crypto-market-recovery-featured-640x360.jpg",
+      "tags": [
+        "Bitcoin",
+        "Mining"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 10.72
+    }
+  },
+  {
+    "uid": "news:okx-founder-rejects-turning-satoshis-bitcoin-into-mining-rewards",
+    "id": "okx-founder-rejects-turning-satoshis-bitcoin-into-mining-rewards",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b178f77e0b9c4d282d498f8",
+    "sourceIds": [
+      "6b178f77e0b9c4d282d498f8"
+    ],
+    "title": "OKX Founder Rejects Turning Satoshi’s Bitcoin Into Mining Rewards",
+    "aliases": [],
+    "slug": "okx-founder-rejects-turning-satoshis-bitcoin-into-mining-rewards",
+    "canonicalUrl": "/news/okx-founder-rejects-turning-satoshis-bitcoin-into-mining-rewards",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Bitcoin",
+      "Mining"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "OKX Founder Rejects Turning Satoshi’s Bitcoin Into Mining Rewards",
+      "link": "https://bitcoinist.com/satoshi-bitcoin-mining-rewards-okx/",
+      "source": "Bitcoinist",
+      "pubDate": "2026-12-08T04:07:29.000Z",
+      "thumbnail": "https://bitcoinist.com/wp-content/uploads/2026/12/satoshi-bitcoin-okx-quantum-featured-revised-640x360.jpg",
+      "tags": [
+        "Bitcoin",
+        "Mining"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 10.71
+    }
+  },
+  {
+    "uid": "news:bitcoin-price-three-red-flags-behind-bitfinexs-36-000-bear-case",
+    "id": "bitcoin-price-three-red-flags-behind-bitfinexs-36-000-bear-case",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b178f77e0b9c4d282d498f9",
+    "sourceIds": [
+      "6b178f77e0b9c4d282d498f9"
+    ],
+    "title": "Bitcoin Price: Three Red Flags Behind Bitfinex’s $36,000 Bear Case",
+    "aliases": [],
+    "slug": "bitcoin-price-three-red-flags-behind-bitfinexs-36-000-bear-case",
+    "canonicalUrl": "/news/bitcoin-price-three-red-flags-behind-bitfinexs-36-000-bear-case",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Trading",
+      "Markets"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Bitcoin Price: Three Red Flags Behind Bitfinex’s $36,000 Bear Case",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-36000-bitfinex-warning/",
+      "source": "NewsBTC",
+      "pubDate": "2026-12-08T04:36:29.000Z",
+      "thumbnail": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-price-downside-risk-featured-750x422.jpg",
+      "tags": [
+        "Trading",
+        "Markets"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 10.72
+    }
+  },
+  {
+    "uid": "news:near-price-whale-makes-4-million-bet-against-the-bears",
+    "id": "near-price-whale-makes-4-million-bet-against-the-bears",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b178f77e0b9c4d282d498fa",
+    "sourceIds": [
+      "6b178f77e0b9c4d282d498fa"
+    ],
+    "title": "NEAR Price: Whale Makes $4 Million Bet Against the Bears",
+    "aliases": [],
+    "slug": "near-price-whale-makes-4-million-bet-against-the-bears",
+    "canonicalUrl": "/news/near-price-whale-makes-4-million-bet-against-the-bears",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Trading",
+      "Markets"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "NEAR Price: Whale Makes $4 Million Bet Against the Bears",
+      "link": "https://www.newsbtc.com/altcoin/near-price-whale-4-million-long/",
+      "source": "NewsBTC",
+      "pubDate": "2026-12-08T04:00:14.000Z",
+      "thumbnail": "https://www.newsbtc.com/wp-content/uploads/2026/12/near-whale-long-featured-750x422.jpg",
+      "tags": [
+        "Trading",
+        "Markets"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 10.66
+    }
+  },
+  {
+    "uid": "news:xrp-futures-exposure-shrank-by-50-5-million-tokens-before-last-weeks-price-collapse",
+    "id": "xrp-futures-exposure-shrank-by-50-5-million-tokens-before-last-weeks-price-collapse",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b178f77e0b9c4d282d498fb",
+    "sourceIds": [
+      "6b178f77e0b9c4d282d498fb"
+    ],
+    "title": "XRP futures exposure shrank by 50.5 million tokens before last week’s price collapse",
+    "aliases": [],
+    "slug": "xrp-futures-exposure-shrank-by-50-5-million-tokens-before-last-weeks-price-collapse",
+    "canonicalUrl": "/news/xrp-futures-exposure-shrank-by-50-5-million-tokens-before-last-weeks-price-collapse",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "DeFi",
+      "NFT",
+      "Web3"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "XRP futures exposure shrank by 50.5 million tokens before last week’s price collapse",
+      "link": "https://cryptoslate.com/xrp-futures-exposure-shrank-by-50-5-million-tokens-before-last-weeks-price-collapse/",
+      "source": "CryptoSlate",
+      "pubDate": "2026-12-08T03:50:48.000Z",
+      "thumbnail": "https://cryptoslate.com/wp-content/uploads/2026/12/xrp-futures-exposure.webp",
+      "tags": [
+        "DeFi",
+        "NFT",
+        "Web3"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.79
+    }
+  },
+  {
+    "uid": "news:who-actually-panicked-when-bitcoins-cryptography-came-under-threat",
+    "id": "who-actually-panicked-when-bitcoins-cryptography-came-under-threat",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b178f77e0b9c4d282d498fc",
+    "sourceIds": [
+      "6b178f77e0b9c4d282d498fc"
+    ],
+    "title": "Who actually panicked when Bitcoin’s cryptography came under threat?",
+    "aliases": [],
+    "slug": "who-actually-panicked-when-bitcoins-cryptography-came-under-threat",
+    "canonicalUrl": "/news/who-actually-panicked-when-bitcoins-cryptography-came-under-threat",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "DeFi",
+      "NFT",
+      "Web3"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Who actually panicked when Bitcoin’s cryptography came under threat?",
+      "link": "https://cryptoslate.com/who-actually-panicked-when-bitcoins-cryptography-came-under-threat/",
+      "source": "CryptoSlate",
+      "pubDate": "2026-12-08T02:40:38.000Z",
+      "thumbnail": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-rumor-megaphone.webp",
+      "tags": [
+        "DeFi",
+        "NFT",
+        "Web3"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.73
+    }
+  },
+  {
+    "uid": "news:openais-proof-against-a-major-four-dimensional-math-conjecture-passes-independent-verification",
+    "id": "openais-proof-against-a-major-four-dimensional-math-conjecture-passes-independent-verification",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b178f77e0b9c4d282d498fd",
+    "sourceIds": [
+      "6b178f77e0b9c4d282d498fd"
+    ],
+    "title": "OpenAI’s proof against a major four-dimensional math conjecture passes independent verification",
+    "aliases": [],
+    "slug": "openais-proof-against-a-major-four-dimensional-math-conjecture-passes-independent-verification",
+    "canonicalUrl": "/news/openais-proof-against-a-major-four-dimensional-math-conjecture-passes-independent-verification",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "DeFi",
+      "NFT",
+      "Web3"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "OpenAI’s proof against a major four-dimensional math conjecture passes independent verification",
+      "link": "https://cryptoslate.com/openais-proof-against-a-major-four-dimensional-math-conjecture-passes-independent-verification/",
+      "source": "CryptoSlate",
+      "pubDate": "2026-12-08T01:30:23.000Z",
+      "thumbnail": "https://cryptoslate.com/wp-content/uploads/2026/12/exotic-sphere-structure.webp",
+      "tags": [
+        "DeFi",
+        "NFT",
+        "Web3"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.84
+    }
+  },
+  {
+    "uid": "news:xrps-rebound-toward-0-80-masks-a-weakness-in-spot-market-demand",
+    "id": "xrps-rebound-toward-0-80-masks-a-weakness-in-spot-market-demand",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b178f77e0b9c4d282d498fe",
+    "sourceIds": [
+      "6b178f77e0b9c4d282d498fe"
+    ],
+    "title": "XRP’s rebound toward $0.80 masks a weakness in spot market demand",
+    "aliases": [],
+    "slug": "xrps-rebound-toward-0-80-masks-a-weakness-in-spot-market-demand",
+    "canonicalUrl": "/news/xrps-rebound-toward-0-80-masks-a-weakness-in-spot-market-demand",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "DeFi",
+      "NFT",
+      "Web3"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "XRP’s rebound toward $0.80 masks a weakness in spot market demand",
+      "link": "https://cryptoslate.com/xrps-rebound-toward-0-80-masks-a-weakness-in-spot-market-demand/",
+      "source": "CryptoSlate",
+      "pubDate": "2026-12-08T00:10:27.000Z",
+      "thumbnail": "https://cryptoslate.com/wp-content/uploads/2026/12/xrp-upstream-price-rebound.webp",
+      "tags": [
+        "DeFi",
+        "NFT",
+        "Web3"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.72
+    }
+  },
+  {
+    "uid": "news:singapores-largest-bank-opens-its-gold-vault-to-retail-with-1-gram-tokens",
+    "id": "singapores-largest-bank-opens-its-gold-vault-to-retail-with-1-gram-tokens",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b17e428dae36b8215597fc7",
+    "sourceIds": [
+      "6b17e428dae36b8215597fc7"
+    ],
+    "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
+    "aliases": [],
+    "slug": "singapores-largest-bank-opens-its-gold-vault-to-retail-with-1-gram-tokens",
+    "canonicalUrl": "/news/singapores-largest-bank-opens-its-gold-vault-to-retail-with-1-gram-tokens",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Altcoins",
+      "Blockchain",
+      "Regulation"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
+      "link": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "pubDate": "2026-12-08T10:31:57.000Z",
+      "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AJ6YKDE5HA46PWQ5BM8NE6/hi-what-are-tokenized-debt-instruments.jpg",
+      "tags": [
+        "Altcoins",
+        "Blockchain",
+        "Regulation"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 12.02
+    }
+  },
+  {
+    "uid": "news:bittorrent-creator-proposes-41-smaller-post-quantum-bitcoin-signatures",
+    "id": "bittorrent-creator-proposes-41-smaller-post-quantum-bitcoin-signatures",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b17e428dae36b8215597fc8",
+    "sourceIds": [
+      "6b17e428dae36b8215597fc8"
+    ],
+    "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+    "aliases": [],
+    "slug": "bittorrent-creator-proposes-41-smaller-post-quantum-bitcoin-signatures",
+    "canonicalUrl": "/news/bittorrent-creator-proposes-41-smaller-post-quantum-bitcoin-signatures",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Altcoins",
+      "Blockchain",
+      "Regulation"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+      "link": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "pubDate": "2026-12-08T10:03:06.000Z",
+      "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AFBT5PZP462XJZHNG33383/smaller-pink-suitcase.png",
+      "tags": [
+        "Altcoins",
+        "Blockchain",
+        "Regulation"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.99
+    }
+  },
+  {
+    "uid": "news:fidelitys-340m-haul-drags-bitcoin-etfs-out-of-slump",
+    "id": "fidelitys-340m-haul-drags-bitcoin-etfs-out-of-slump",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b17e428dae36b8215597fc9",
+    "sourceIds": [
+      "6b17e428dae36b8215597fc9"
+    ],
+    "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+    "aliases": [],
+    "slug": "fidelitys-340m-haul-drags-bitcoin-etfs-out-of-slump",
+    "canonicalUrl": "/news/fidelitys-340m-haul-drags-bitcoin-etfs-out-of-slump",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Altcoins",
+      "Blockchain",
+      "Regulation"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+      "link": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "pubDate": "2026-12-08T08:31:57.000Z",
+      "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3BNHNN1HMXCX6AA83T10V84/bitcoin-etf-5.jpg",
+      "tags": [
+        "Altcoins",
+        "Blockchain",
+        "Regulation"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.89
+    }
+  },
+  {
+    "uid": "news:ionic-digital-sells-remaining-bitcoin-for-175m-to-fund-data-center-push",
+    "id": "ionic-digital-sells-remaining-bitcoin-for-175m-to-fund-data-center-push",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b17e428dae36b8215597fca",
+    "sourceIds": [
+      "6b17e428dae36b8215597fca"
+    ],
+    "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+    "aliases": [],
+    "slug": "ionic-digital-sells-remaining-bitcoin-for-175m-to-fund-data-center-push",
+    "canonicalUrl": "/news/ionic-digital-sells-remaining-bitcoin-for-175m-to-fund-data-center-push",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Altcoins",
+      "Blockchain",
+      "Regulation"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+      "link": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "pubDate": "2026-12-08T07:43:49.000Z",
+      "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9A7GA5KVVYGX94B35R87SB6/hi-top-5-biggest-bitcoin-mining-farms.jpg",
+      "tags": [
+        "Altcoins",
+        "Blockchain",
+        "Regulation"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.97
+    }
+  },
+  {
+    "uid": "news:can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade",
+    "id": "can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b17e428dae36b8215597fcb",
+    "sourceIds": [
+      "6b17e428dae36b8215597fcb"
+    ],
+    "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+    "aliases": [],
+    "slug": "can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade",
+    "canonicalUrl": "/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Altcoins",
+      "Blockchain",
+      "Regulation"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+      "link": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "pubDate": "2026-12-08T05:57:10.000Z",
+      "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S2WWX28WTFRBM0ZT2S613A/magazineq-day-fact-check-all-21m-bitcoin-are-at-risk-to-quantum-computers.jpg",
+      "tags": [
+        "Altcoins",
+        "Blockchain",
+        "Regulation"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 12.05
+    }
+  },
+  {
+    "uid": "news:bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography",
+    "id": "bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b17e428dae36b8215597fcc",
+    "sourceIds": [
+      "6b17e428dae36b8215597fcc"
+    ],
+    "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+    "aliases": [],
+    "slug": "bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography",
+    "canonicalUrl": "/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Altcoins",
+      "Blockchain",
+      "Regulation"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+      "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "pubDate": "2026-12-08T04:57:35.000Z",
+      "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99YYRTJQD1PDYQAF4TGXVBX/hi-quantum-computers-could-bring-lost-bitcoin-back-to-life-heres-how-2.jpg",
+      "tags": [
+        "Altcoins",
+        "Blockchain",
+        "Regulation"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 12.1
+    }
+  },
+  {
+    "uid": "news:solana-treasury-giant-moves-38-65-million-to-falconx-days-before-earnings",
+    "id": "solana-treasury-giant-moves-38-65-million-to-falconx-days-before-earnings",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b17e428dae36b8215597fcd",
+    "sourceIds": [
+      "6b17e428dae36b8215597fcd"
+    ],
+    "title": "Solana Treasury Giant Moves $38.65 Million to FalconX Days Before Earnings",
+    "aliases": [],
+    "slug": "solana-treasury-giant-moves-38-65-million-to-falconx-days-before-earnings",
+    "canonicalUrl": "/news/solana-treasury-giant-moves-38-65-million-to-falconx-days-before-earnings",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Bitcoin",
+      "Mining"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Solana Treasury Giant Moves $38.65 Million to FalconX Days Before Earnings",
+      "link": "https://bitcoinist.com/solana-treasury-forward-industries-falconx-transfer/",
+      "source": "Bitcoinist",
+      "pubDate": "2026-12-08T08:12:23.000Z",
+      "thumbnail": "https://bitcoinist.com/wp-content/uploads/2026/12/solana-treasury-falconx-featured-640x360.jpg",
+      "tags": [
+        "Bitcoin",
+        "Mining"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 10.73
+    }
+  },
+  {
+    "uid": "news:xrp-liquidity-index-drops-92-on-binance-hits-7-year-low",
+    "id": "xrp-liquidity-index-drops-92-on-binance-hits-7-year-low",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b17e428dae36b8215597fce",
+    "sourceIds": [
+      "6b17e428dae36b8215597fce"
+    ],
+    "title": "XRP Liquidity Index Drops 92% on Binance, Hits 7-Year Low",
+    "aliases": [],
+    "slug": "xrp-liquidity-index-drops-92-on-binance-hits-7-year-low",
+    "canonicalUrl": "/news/xrp-liquidity-index-drops-92-on-binance-hits-7-year-low",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Trading",
+      "Markets"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "XRP Liquidity Index Drops 92% on Binance, Hits 7-Year Low",
+      "link": "https://www.newsbtc.com/altcoin-news/xrp-liquidity-binance-7-year-low/",
+      "source": "NewsBTC",
+      "pubDate": "2026-12-08T08:15:52.000Z",
+      "thumbnail": "https://www.newsbtc.com/wp-content/uploads/2026/12/xrp-binance-liquidity-featured-750x422.jpg",
+      "tags": [
+        "Trading",
+        "Markets"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 10.68
+    }
+  },
+  {
+    "uid": "news:bitmine-raised-280-million-to-expand-its-ethereum-empire-and-could-spend-385-million-unwinding-the-deal",
+    "id": "bitmine-raised-280-million-to-expand-its-ethereum-empire-and-could-spend-385-million-unwinding-the-deal",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b17e428dae36b8215597fcf",
+    "sourceIds": [
+      "6b17e428dae36b8215597fcf"
+    ],
+    "title": "BitMine raised $280 million to expand its Ethereum empire and could spend $385 million unwinding the deal",
+    "aliases": [],
+    "slug": "bitmine-raised-280-million-to-expand-its-ethereum-empire-and-could-spend-385-million-unwinding-the-deal",
+    "canonicalUrl": "/news/bitmine-raised-280-million-to-expand-its-ethereum-empire-and-could-spend-385-million-unwinding-the-deal",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "DeFi",
+      "NFT",
+      "Web3"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "BitMine raised $280 million to expand its Ethereum empire and could spend $385 million unwinding the deal",
+      "link": "https://cryptoslate.com/bitmine-raised-280-million-to-expand-its-ethereum-empire-and-could-spend-385-million-unwinding-the-deal/",
+      "source": "CryptoSlate",
+      "pubDate": "2026-12-08T10:30:46.000Z",
+      "thumbnail": "https://cryptoslate.com/wp-content/uploads/2026/12/bitmine-preferred-return-loop.webp",
+      "tags": [
+        "DeFi",
+        "NFT",
+        "Web3"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.89
+    }
+  },
+  {
+    "uid": "news:solanas-lending-markets-relied-heavily-on-three-addresses-during-a-20-4-million-liquidation-wave",
+    "id": "solanas-lending-markets-relied-heavily-on-three-addresses-during-a-20-4-million-liquidation-wave",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b17e428dae36b8215597fd0",
+    "sourceIds": [
+      "6b17e428dae36b8215597fd0"
+    ],
+    "title": "Solana’s lending markets relied heavily on three addresses during a $20.4 million liquidation wave",
+    "aliases": [],
+    "slug": "solanas-lending-markets-relied-heavily-on-three-addresses-during-a-20-4-million-liquidation-wave",
+    "canonicalUrl": "/news/solanas-lending-markets-relied-heavily-on-three-addresses-during-a-20-4-million-liquidation-wave",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "DeFi",
+      "NFT",
+      "Web3"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Solana’s lending markets relied heavily on three addresses during a $20.4 million liquidation wave",
+      "link": "https://cryptoslate.com/solanas-lending-markets-relied-heavily-on-three-addresses-during-a-20-4-million-liquidation-wave/",
+      "source": "CryptoSlate",
+      "pubDate": "2026-12-08T09:10:01.000Z",
+      "thumbnail": "https://cryptoslate.com/wp-content/uploads/2026/12/liquidator-repayment-share.webp",
+      "tags": [
+        "DeFi",
+        "NFT",
+        "Web3"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.85
+    }
+  },
+  {
+    "uid": "news:aave-reopens-ethereum-borrowing-with-just-38-400-weth-standing-between-borrowers-and-sharply-higher-rates",
+    "id": "aave-reopens-ethereum-borrowing-with-just-38-400-weth-standing-between-borrowers-and-sharply-higher-rates",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b17e428dae36b8215597fd1",
+    "sourceIds": [
+      "6b17e428dae36b8215597fd1"
+    ],
+    "title": "Aave reopens Ethereum borrowing with just 38,400 WETH standing between borrowers and sharply higher rates",
+    "aliases": [],
+    "slug": "aave-reopens-ethereum-borrowing-with-just-38-400-weth-standing-between-borrowers-and-sharply-higher-rates",
+    "canonicalUrl": "/news/aave-reopens-ethereum-borrowing-with-just-38-400-weth-standing-between-borrowers-and-sharply-higher-rates",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "DeFi",
+      "NFT",
+      "Web3"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Aave reopens Ethereum borrowing with just 38,400 WETH standing between borrowers and sharply higher rates",
+      "link": "https://cryptoslate.com/aave-reopens-ethereum-borrowing-with-just-38400-weth-standing-between-borrowers-and-sharply-higher-rates/",
+      "source": "CryptoSlate",
+      "pubDate": "2026-12-08T07:50:39.000Z",
+      "thumbnail": "https://cryptoslate.com/wp-content/uploads/2026/12/ether-lending-sluice.webp",
+      "tags": [
+        "DeFi",
+        "NFT",
+        "Web3"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.87
+    }
+  },
+  {
+    "uid": "news:bitcoins-quantum-security-push-moves-from-developer-proposals-to-wall-streets-infrastructure",
+    "id": "bitcoins-quantum-security-push-moves-from-developer-proposals-to-wall-streets-infrastructure",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b17e428dae36b8215597fd2",
+    "sourceIds": [
+      "6b17e428dae36b8215597fd2"
+    ],
+    "title": "Bitcoin’s quantum security push moves from developer proposals to Wall Street’s infrastructure",
+    "aliases": [],
+    "slug": "bitcoins-quantum-security-push-moves-from-developer-proposals-to-wall-streets-infrastructure",
+    "canonicalUrl": "/news/bitcoins-quantum-security-push-moves-from-developer-proposals-to-wall-streets-infrastructure",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "DeFi",
+      "NFT",
+      "Web3"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Bitcoin’s quantum security push moves from developer proposals to Wall Street’s infrastructure",
+      "link": "https://cryptoslate.com/bitcoins-quantum-security-push-moves-from-developer-proposals-to-wall-streets-infrastructure/",
+      "source": "CryptoSlate",
+      "pubDate": "2026-12-08T06:30:54.000Z",
+      "thumbnail": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-custody-rehearsal.webp",
+      "tags": [
+        "DeFi",
+        "NFT",
+        "Web3"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.84
+    }
+  },
+  {
+    "uid": "news:ecb-wants-europeans-to-spend-digital-euros-without-draining-their-bank-deposits",
+    "id": "ecb-wants-europeans-to-spend-digital-euros-without-draining-their-bank-deposits",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b17e428dae36b8215597fd3",
+    "sourceIds": [
+      "6b17e428dae36b8215597fd3"
+    ],
+    "title": "ECB wants Europeans to spend digital euros without draining their bank deposits",
+    "aliases": [],
+    "slug": "ecb-wants-europeans-to-spend-digital-euros-without-draining-their-bank-deposits",
+    "canonicalUrl": "/news/ecb-wants-europeans-to-spend-digital-euros-without-draining-their-bank-deposits",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "DeFi",
+      "NFT",
+      "Web3"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "ECB wants Europeans to spend digital euros without draining their bank deposits",
+      "link": "https://cryptoslate.com/ecb-wants-europeans-to-spend-digital-euros-without-draining-their-bank-deposits/",
+      "source": "CryptoSlate",
+      "pubDate": "2026-12-08T05:10:16.000Z",
+      "thumbnail": "https://cryptoslate.com/wp-content/uploads/2026/12/digital-euro-overflow.webp",
+      "tags": [
+        "DeFi",
+        "NFT",
+        "Web3"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.77
+    }
+  },
+  {
+    "uid": "news:sec-proposes-broker-dealer-overhaul-to-bring-crypto-securities-under-one-roof",
+    "id": "sec-proposes-broker-dealer-overhaul-to-bring-crypto-securities-under-one-roof",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b183899aade3de3b7a5542c",
+    "sourceIds": [
+      "6b183899aade3de3b7a5542c"
+    ],
+    "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
+    "aliases": [],
+    "slug": "sec-proposes-broker-dealer-overhaul-to-bring-crypto-securities-under-one-roof",
+    "canonicalUrl": "/news/sec-proposes-broker-dealer-overhaul-to-bring-crypto-securities-under-one-roof",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Altcoins",
+      "Blockchain",
+      "Regulation"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
+      "link": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "pubDate": "2026-12-08T16:18:59.000Z",
+      "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B6QCA2RDQ81MC3V5BBFNK1/news-coffee-crypto2-breaking-news.jpg",
+      "tags": [
+        "Altcoins",
+        "Blockchain",
+        "Regulation"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 12.02
+    }
+  },
+  {
+    "uid": "news:should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures",
+    "id": "should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b183899aade3de3b7a5542d",
+    "sourceIds": [
+      "6b183899aade3de3b7a5542d"
+    ],
+    "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
+    "aliases": [],
+    "slug": "should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures",
+    "canonicalUrl": "/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Altcoins",
+      "Blockchain",
+      "Regulation"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
+      "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "pubDate": "2026-12-08T15:43:28.000Z",
+      "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B0WJVKJ4TVGKKRKMW3A7VZ/magazineq-day-bitcoin-faces-6-massive-problems-upgrading-to-post-quantum.jpg",
+      "tags": [
+        "Altcoins",
+        "Blockchain",
+        "Regulation"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 12.1
+    }
+  },
+  {
+    "uid": "news:crypto-hacks-nearly-triple-as-ai-reshapes-the-hunt-for-security-flaws-immunefi",
+    "id": "crypto-hacks-nearly-triple-as-ai-reshapes-the-hunt-for-security-flaws-immunefi",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b183899aade3de3b7a5542e",
+    "sourceIds": [
+      "6b183899aade3de3b7a5542e"
+    ],
+    "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
+    "aliases": [],
+    "slug": "crypto-hacks-nearly-triple-as-ai-reshapes-the-hunt-for-security-flaws-immunefi",
+    "canonicalUrl": "/news/crypto-hacks-nearly-triple-as-ai-reshapes-the-hunt-for-security-flaws-immunefi",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Altcoins",
+      "Blockchain",
+      "Regulation"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
+      "link": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "pubDate": "2026-12-08T15:29:27.000Z",
+      "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B27R03S25W5PV8HBSRKACE/hi-the-perfect-storm-defi-hacks-will-advance-the-crypto-sector-moving-forward-2.jpg",
+      "tags": [
+        "Altcoins",
+        "Blockchain",
+        "Regulation"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 12.1
+    }
+  },
+  {
+    "uid": "news:ecb-sets-may-2027-test-for-pontes-dlt-platform-as-adoption-reaches-34-firms",
+    "id": "ecb-sets-may-2027-test-for-pontes-dlt-platform-as-adoption-reaches-34-firms",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b183899aade3de3b7a5542f",
+    "sourceIds": [
+      "6b183899aade3de3b7a5542f"
+    ],
+    "title": "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms",
+    "aliases": [],
+    "slug": "ecb-sets-may-2027-test-for-pontes-dlt-platform-as-adoption-reaches-34-firms",
+    "canonicalUrl": "/news/ecb-sets-may-2027-test-for-pontes-dlt-platform-as-adoption-reaches-34-firms",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Altcoins",
+      "Blockchain",
+      "Regulation"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms",
+      "link": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "pubDate": "2026-12-08T14:20:01.000Z",
+      "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AY83XMZC2FDPMKTHV99APJ/regulations-eu-europe.jpg",
+      "tags": [
+        "Altcoins",
+        "Blockchain",
+        "Regulation"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.94
+    }
+  },
+  {
+    "uid": "news:zcash-poll-sees-near-unanimous-support-for-quantum-security-measures",
+    "id": "zcash-poll-sees-near-unanimous-support-for-quantum-security-measures",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b183899aade3de3b7a55430",
+    "sourceIds": [
+      "6b183899aade3de3b7a55430"
+    ],
+    "title": "Zcash poll sees near-unanimous support for quantum security measures",
+    "aliases": [],
+    "slug": "zcash-poll-sees-near-unanimous-support-for-quantum-security-measures",
+    "canonicalUrl": "/news/zcash-poll-sees-near-unanimous-support-for-quantum-security-measures",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Altcoins",
+      "Blockchain",
+      "Regulation"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Zcash poll sees near-unanimous support for quantum security measures",
+      "link": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "pubDate": "2026-12-08T13:43:40.000Z",
+      "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AXCEARKR4H5D454WMA9CD6/quantum-computer-background.png",
+      "tags": [
+        "Altcoins",
+        "Blockchain",
+        "Regulation"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.97
+    }
+  },
+  {
+    "uid": "news:higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu",
+    "id": "higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b183899aade3de3b7a55431",
+    "sourceIds": [
+      "6b183899aade3de3b7a55431"
+    ],
+    "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+    "aliases": [],
+    "slug": "higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu",
+    "canonicalUrl": "/news/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Altcoins",
+      "Blockchain",
+      "Regulation"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+      "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "pubDate": "2026-12-08T13:30:00.000Z",
+      "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98FN9SR7YJ87ZXEBKNP27P3/cointelegraph-alice-liu-illustration.png",
+      "tags": [
+        "Altcoins",
+        "Blockchain",
+        "Regulation"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.99
+    }
+  },
+  {
+    "uid": "news:qivalis-begins-euro-stablecoin-rollout-on-ethereum-with-select-partners",
+    "id": "qivalis-begins-euro-stablecoin-rollout-on-ethereum-with-select-partners",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b183899aade3de3b7a55432",
+    "sourceIds": [
+      "6b183899aade3de3b7a55432"
+    ],
+    "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+    "aliases": [],
+    "slug": "qivalis-begins-euro-stablecoin-rollout-on-ethereum-with-select-partners",
+    "canonicalUrl": "/news/qivalis-begins-euro-stablecoin-rollout-on-ethereum-with-select-partners",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Altcoins",
+      "Blockchain",
+      "Regulation"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+      "link": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "pubDate": "2026-12-08T12:33:11.000Z",
+      "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9APH1YG5SCG3XJ6CMVBM2TS/hi-stablecoins-are-dominating-the-market-ahead-of-halving-and-market-uncertainty2.jpg",
+      "tags": [
+        "Altcoins",
+        "Blockchain",
+        "Regulation"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 12.07
+    }
+  },
+  {
+    "uid": "news:eu-weighs-kucoin-transaction-ban-in-new-russia-sanctions-package",
+    "id": "eu-weighs-kucoin-transaction-ban-in-new-russia-sanctions-package",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b183899aade3de3b7a55433",
+    "sourceIds": [
+      "6b183899aade3de3b7a55433"
+    ],
+    "title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
+    "aliases": [],
+    "slug": "eu-weighs-kucoin-transaction-ban-in-new-russia-sanctions-package",
+    "canonicalUrl": "/news/eu-weighs-kucoin-transaction-ban-in-new-russia-sanctions-package",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Altcoins",
+      "Blockchain",
+      "Regulation"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
+      "link": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "pubDate": "2026-12-08T12:11:06.000Z",
+      "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ANYAM2B7EFV6PZC0VSRPZ5/kucoin-eu-blocked.png",
+      "tags": [
+        "Altcoins",
+        "Blockchain",
+        "Regulation"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.95
+    }
+  },
+  {
+    "uid": "news:apechain-plans-restart-after-9-9m-exploit-and-openai-security-checks",
+    "id": "apechain-plans-restart-after-9-9m-exploit-and-openai-security-checks",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b183899aade3de3b7a55434",
+    "sourceIds": [
+      "6b183899aade3de3b7a55434"
+    ],
+    "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
+    "aliases": [],
+    "slug": "apechain-plans-restart-after-9-9m-exploit-and-openai-security-checks",
+    "canonicalUrl": "/news/apechain-plans-restart-after-9-9m-exploit-and-openai-security-checks",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Altcoins",
+      "Blockchain",
+      "Regulation"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
+      "link": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "pubDate": "2026-12-08T11:00:47.000Z",
+      "thumbnail": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AK1ZWSJFEPGBGJZJ780XMG/apecoin-token.jpg",
+      "tags": [
+        "Altcoins",
+        "Blockchain",
+        "Regulation"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.93
+    }
+  },
+  {
+    "uid": "news:ubs-crypto-push-could-bring-more-wealth-into-spot-crypto-etfs",
+    "id": "ubs-crypto-push-could-bring-more-wealth-into-spot-crypto-etfs",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b183899aade3de3b7a55435",
+    "sourceIds": [
+      "6b183899aade3de3b7a55435"
+    ],
+    "title": "UBS Crypto Push Could Bring More Wealth Into Spot Crypto ETFs",
+    "aliases": [],
+    "slug": "ubs-crypto-push-could-bring-more-wealth-into-spot-crypto-etfs",
+    "canonicalUrl": "/news/ubs-crypto-push-could-bring-more-wealth-into-spot-crypto-etfs",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Bitcoin",
+      "Mining"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "UBS Crypto Push Could Bring More Wealth Into Spot Crypto ETFs",
+      "link": "https://bitcoinist.com/ubs-crypto-spot-etfs/",
+      "source": "Bitcoinist",
+      "pubDate": "2026-12-08T15:27:44.000Z",
+      "thumbnail": "https://bitcoinist.com/wp-content/uploads/2026/12/ubs-bitcoin-crypto-etps-cover-640x360.jpg",
+      "tags": [
+        "Bitcoin",
+        "Mining"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 10.64
+    }
+  },
+  {
+    "uid": "news:bitcoin-trades-at-nearly-5-premium-in-korea-after-crypto-market-crash",
+    "id": "bitcoin-trades-at-nearly-5-premium-in-korea-after-crypto-market-crash",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b183899aade3de3b7a55436",
+    "sourceIds": [
+      "6b183899aade3de3b7a55436"
+    ],
+    "title": "Bitcoin Trades at Nearly 5% Premium in Korea After Crypto Market Crash",
+    "aliases": [],
+    "slug": "bitcoin-trades-at-nearly-5-premium-in-korea-after-crypto-market-crash",
+    "canonicalUrl": "/news/bitcoin-trades-at-nearly-5-premium-in-korea-after-crypto-market-crash",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Bitcoin",
+      "Mining"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Bitcoin Trades at Nearly 5% Premium in Korea After Crypto Market Crash",
+      "link": "https://bitcoinist.com/bitcoin-kimchi-premium-korea-crypto-trading/",
+      "source": "Bitcoinist",
+      "pubDate": "2026-12-08T13:28:25.000Z",
+      "thumbnail": "https://bitcoinist.com/wp-content/uploads/2026/12/bitcoin-south-korea-kimchi-premium-featured-640x360.jpg",
+      "tags": [
+        "Bitcoin",
+        "Mining"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 10.73
+    }
+  },
+  {
+    "uid": "news:bitcoin-developers-reveal-new-plan-to-protect-btc-from-quantum-attacks",
+    "id": "bitcoin-developers-reveal-new-plan-to-protect-btc-from-quantum-attacks",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b183899aade3de3b7a55437",
+    "sourceIds": [
+      "6b183899aade3de3b7a55437"
+    ],
+    "title": "Bitcoin Developers Reveal New Plan to Protect BTC From Quantum Attacks",
+    "aliases": [],
+    "slug": "bitcoin-developers-reveal-new-plan-to-protect-btc-from-quantum-attacks",
+    "canonicalUrl": "/news/bitcoin-developers-reveal-new-plan-to-protect-btc-from-quantum-attacks",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Bitcoin",
+      "Mining"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Bitcoin Developers Reveal New Plan to Protect BTC From Quantum Attacks",
+      "link": "https://bitcoinist.com/bitcoin-quantum-upgrade/",
+      "source": "Bitcoinist",
+      "pubDate": "2026-12-08T11:17:45.000Z",
+      "thumbnail": "https://bitcoinist.com/wp-content/uploads/2026/12/bitcoin-quantum-upgrade-cover-640x360.jpg",
+      "tags": [
+        "Bitcoin",
+        "Mining"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 10.66
+    }
+  },
+  {
+    "uid": "news:binance-earn-expands-us-etf-list-to-43-including-3x-stock-bets",
+    "id": "binance-earn-expands-us-etf-list-to-43-including-3x-stock-bets",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b183899aade3de3b7a55438",
+    "sourceIds": [
+      "6b183899aade3de3b7a55438"
+    ],
+    "title": "Binance Earn Expands US ETF List to 43, Including 3x Stock Bets",
+    "aliases": [],
+    "slug": "binance-earn-expands-us-etf-list-to-43-including-3x-stock-bets",
+    "canonicalUrl": "/news/binance-earn-expands-us-etf-list-to-43-including-3x-stock-bets",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Trading",
+      "Markets"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Binance Earn Expands US ETF List to 43, Including 3x Stock Bets",
+      "link": "https://www.newsbtc.com/crypto-news/binance-earn-us-etf-expansion/",
+      "source": "NewsBTC",
+      "pubDate": "2026-12-08T15:30:46.000Z",
+      "thumbnail": "https://www.newsbtc.com/wp-content/uploads/2026/12/binance-earn-us-etfs-featured-750x422.jpg",
+      "tags": [
+        "Trading",
+        "Markets"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 10.69
+    }
+  },
+  {
+    "uid": "news:bitcoin-long-liquidations-on-binance-break-a-5-year-record-by-one-measure",
+    "id": "bitcoin-long-liquidations-on-binance-break-a-5-year-record-by-one-measure",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b183899aade3de3b7a55439",
+    "sourceIds": [
+      "6b183899aade3de3b7a55439"
+    ],
+    "title": "Bitcoin Long Liquidations on Binance Break a 5-Year Record by One Measure",
+    "aliases": [],
+    "slug": "bitcoin-long-liquidations-on-binance-break-a-5-year-record-by-one-measure",
+    "canonicalUrl": "/news/bitcoin-long-liquidations-on-binance-break-a-5-year-record-by-one-measure",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Trading",
+      "Markets"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Bitcoin Long Liquidations on Binance Break a 5-Year Record by One Measure",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-long-liquidations-binance-record/",
+      "source": "NewsBTC",
+      "pubDate": "2026-12-08T13:34:23.000Z",
+      "thumbnail": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-long-liquidations-featured-750x422.jpg",
+      "tags": [
+        "Trading",
+        "Markets"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 10.74
+    }
+  },
+  {
+    "uid": "news:kucoin-faces-potential-eu-wide-ban-under-new-russia-sanctions",
+    "id": "kucoin-faces-potential-eu-wide-ban-under-new-russia-sanctions",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b183899aade3de3b7a5543a",
+    "sourceIds": [
+      "6b183899aade3de3b7a5543a"
+    ],
+    "title": "KuCoin Faces Potential EU Wide Ban Under New Russia Sanctions",
+    "aliases": [],
+    "slug": "kucoin-faces-potential-eu-wide-ban-under-new-russia-sanctions",
+    "canonicalUrl": "/news/kucoin-faces-potential-eu-wide-ban-under-new-russia-sanctions",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "Trading",
+      "Markets"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "KuCoin Faces Potential EU Wide Ban Under New Russia Sanctions",
+      "link": "https://www.newsbtc.com/crypto-news/kucoin-eu-sanctions/",
+      "source": "NewsBTC",
+      "pubDate": "2026-12-08T11:11:49.000Z",
+      "thumbnail": "https://www.newsbtc.com/wp-content/uploads/2026/12/kucoin-eu-sanctions-featured-750x422.jpg",
+      "tags": [
+        "Trading",
+        "Markets"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 10.66
+    }
+  },
+  {
+    "uid": "news:bitcoin-developers-propose-a-backup-spending-route-for-the-post-quantum-era",
+    "id": "bitcoin-developers-propose-a-backup-spending-route-for-the-post-quantum-era",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b183899aade3de3b7a5543b",
+    "sourceIds": [
+      "6b183899aade3de3b7a5543b"
+    ],
+    "title": "Bitcoin developers propose a backup spending route for the post-quantum era",
+    "aliases": [],
+    "slug": "bitcoin-developers-propose-a-backup-spending-route-for-the-post-quantum-era",
+    "canonicalUrl": "/news/bitcoin-developers-propose-a-backup-spending-route-for-the-post-quantum-era",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "DeFi",
+      "NFT",
+      "Web3"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Bitcoin developers propose a backup spending route for the post-quantum era",
+      "link": "https://cryptoslate.com/bitcoin-developers-propose-a-backup-spending-route-for-the-post-quantum-era/",
+      "source": "CryptoSlate",
+      "pubDate": "2026-12-08T17:00:14.000Z",
+      "thumbnail": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-wallet-backup-hatch.webp",
+      "tags": [
+        "DeFi",
+        "NFT",
+        "Web3"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.77
+    }
+  },
+  {
+    "uid": "news:bitcoin-etf-investors-are-sitting-on-30-billion-in-losses-but-fidelity-just-drew-a-wave-of-fresh-money",
+    "id": "bitcoin-etf-investors-are-sitting-on-30-billion-in-losses-but-fidelity-just-drew-a-wave-of-fresh-money",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b183899aade3de3b7a5543c",
+    "sourceIds": [
+      "6b183899aade3de3b7a5543c"
+    ],
+    "title": "Bitcoin ETF investors are sitting on $30 billion in losses but Fidelity just drew a wave of fresh money",
+    "aliases": [],
+    "slug": "bitcoin-etf-investors-are-sitting-on-30-billion-in-losses-but-fidelity-just-drew-a-wave-of-fresh-money",
+    "canonicalUrl": "/news/bitcoin-etf-investors-are-sitting-on-30-billion-in-losses-but-fidelity-just-drew-a-wave-of-fresh-money",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "DeFi",
+      "NFT",
+      "Web3"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Bitcoin ETF investors are sitting on $30 billion in losses but Fidelity just drew a wave of fresh money",
+      "link": "https://cryptoslate.com/bitcoin-etf-investors-are-sitting-on-30-billion-in-losses-but-fidelity-just-drew-a-wave-of-fresh-money/",
+      "source": "CryptoSlate",
+      "pubDate": "2026-12-08T16:00:06.000Z",
+      "thumbnail": "https://cryptoslate.com/wp-content/uploads/2026/12/fidelity-bitcoin-inflow-spillway.webp",
+      "tags": [
+        "DeFi",
+        "NFT",
+        "Web3"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.89
+    }
+  },
+  {
+    "uid": "news:coinbase-is-changing-how-wall-streets-bitcoin-is-stored-as-quantum-fears-accelerate",
+    "id": "coinbase-is-changing-how-wall-streets-bitcoin-is-stored-as-quantum-fears-accelerate",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b183899aade3de3b7a5543d",
+    "sourceIds": [
+      "6b183899aade3de3b7a5543d"
+    ],
+    "title": "Coinbase is changing how Wall Street’s Bitcoin is stored as quantum fears accelerate",
+    "aliases": [],
+    "slug": "coinbase-is-changing-how-wall-streets-bitcoin-is-stored-as-quantum-fears-accelerate",
+    "canonicalUrl": "/news/coinbase-is-changing-how-wall-streets-bitcoin-is-stored-as-quantum-fears-accelerate",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "DeFi",
+      "NFT",
+      "Web3"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Coinbase is changing how Wall Street’s Bitcoin is stored as quantum fears accelerate",
+      "link": "https://cryptoslate.com/coinbase-is-changing-how-wall-streets-bitcoin-is-stored-as-quantum-fears-accelerate/",
+      "source": "CryptoSlate",
+      "pubDate": "2026-12-08T15:20:45.000Z",
+      "thumbnail": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-vault-rail-switch.webp",
+      "tags": [
+        "DeFi",
+        "NFT",
+        "Web3"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.8
+    }
+  },
+  {
+    "uid": "news:bitcoin-treasury-firms-are-selling-the-asset-they-spent-millions-accumulating-as-debt-pressures-mount",
+    "id": "bitcoin-treasury-firms-are-selling-the-asset-they-spent-millions-accumulating-as-debt-pressures-mount",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b183899aade3de3b7a5543e",
+    "sourceIds": [
+      "6b183899aade3de3b7a5543e"
+    ],
+    "title": "Bitcoin treasury firms are selling the asset they spent millions accumulating as debt pressures mount",
+    "aliases": [],
+    "slug": "bitcoin-treasury-firms-are-selling-the-asset-they-spent-millions-accumulating-as-debt-pressures-mount",
+    "canonicalUrl": "/news/bitcoin-treasury-firms-are-selling-the-asset-they-spent-millions-accumulating-as-debt-pressures-mount",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "DeFi",
+      "NFT",
+      "Web3"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Bitcoin treasury firms are selling the asset they spent millions accumulating as debt pressures mount",
+      "link": "https://cryptoslate.com/bitcoin-treasury-firms-are-selling-the-asset-they-spent-millions-accumulating-as-debt-pressures-mount/",
+      "source": "CryptoSlate",
+      "pubDate": "2026-12-08T14:50:39.000Z",
+      "thumbnail": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-data-center-pivot.webp",
+      "tags": [
+        "DeFi",
+        "NFT",
+        "Web3"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.87
+    }
+  },
+  {
+    "uid": "news:an-electricity-token-logged-2-3-billion-across-91-transfers-where-did-xrp-come-in",
+    "id": "an-electricity-token-logged-2-3-billion-across-91-transfers-where-did-xrp-come-in",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b183899aade3de3b7a5543f",
+    "sourceIds": [
+      "6b183899aade3de3b7a5543f"
+    ],
+    "title": "An electricity token logged $2.3 billion across 91 transfers. Where did XRP come in?",
+    "aliases": [],
+    "slug": "an-electricity-token-logged-2-3-billion-across-91-transfers-where-did-xrp-come-in",
+    "canonicalUrl": "/news/an-electricity-token-logged-2-3-billion-across-91-transfers-where-did-xrp-come-in",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "DeFi",
+      "NFT",
+      "Web3"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "An electricity token logged $2.3 billion across 91 transfers. Where did XRP come in?",
+      "link": "https://cryptoslate.com/an-electricity-token-logged-2-3-billion-across-91-transfers-where-did-xrp-come-in/",
+      "source": "CryptoSlate",
+      "pubDate": "2026-12-08T13:30:07.000Z",
+      "thumbnail": "https://cryptoslate.com/wp-content/uploads/2026/12/jmwh-token-round-trip.webp",
+      "tags": [
+        "DeFi",
+        "NFT",
+        "Web3"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.79
+    }
+  },
+  {
+    "uid": "news:ai-shopping-bots-are-using-ordinary-checkouts-forcing-stores-to-decide-which-orders-to-trust",
+    "id": "ai-shopping-bots-are-using-ordinary-checkouts-forcing-stores-to-decide-which-orders-to-trust",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b183899aade3de3b7a55440",
+    "sourceIds": [
+      "6b183899aade3de3b7a55440"
+    ],
+    "title": "AI shopping bots are using ordinary checkouts, forcing stores to decide which orders to trust",
+    "aliases": [],
+    "slug": "ai-shopping-bots-are-using-ordinary-checkouts-forcing-stores-to-decide-which-orders-to-trust",
+    "canonicalUrl": "/news/ai-shopping-bots-are-using-ordinary-checkouts-forcing-stores-to-decide-which-orders-to-trust",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "DeFi",
+      "NFT",
+      "Web3"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "AI shopping bots are using ordinary checkouts, forcing stores to decide which orders to trust",
+      "link": "https://cryptoslate.com/ai-shopping-bots-are-using-ordinary-checkouts-forcing-stores-to-decide-which-orders-to-trust/",
+      "source": "CryptoSlate",
+      "pubDate": "2026-12-08T12:30:49.000Z",
+      "thumbnail": "https://cryptoslate.com/wp-content/uploads/2026/12/shopper-authorization-ticket.webp",
+      "tags": [
+        "DeFi",
+        "NFT",
+        "Web3"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.84
+    }
+  },
+  {
+    "uid": "news:can-crypto-win-over-a-democratic-congress-in-2027-stand-with-cryptos-mason-lynaugh-sees-an-opening-for-clarity",
+    "id": "can-crypto-win-over-a-democratic-congress-in-2027-stand-with-cryptos-mason-lynaugh-sees-an-opening-for-clarity",
+    "type": "news",
+    "sourceType": "news",
+    "sourceId": "6b183899aade3de3b7a55441",
+    "sourceIds": [
+      "6b183899aade3de3b7a55441"
+    ],
+    "title": "Can crypto win over a Democratic Congress in 2027? Stand With Crypto’s Mason Lynaugh sees an opening for CLARITY",
+    "aliases": [],
+    "slug": "can-crypto-win-over-a-democratic-congress-in-2027-stand-with-cryptos-mason-lynaugh-sees-an-opening-for-clarity",
+    "canonicalUrl": "/news/can-crypto-win-over-a-democratic-congress-in-2027-stand-with-cryptos-mason-lynaugh-sees-an-opening-for-clarity",
+    "language": "en",
+    "visibility": "public",
+    "status": "published",
+    "difficulty": null,
+    "categoryId": null,
+    "tags": [
+      "DeFi",
+      "NFT",
+      "Web3"
+    ],
+    "summary": "",
+    "seoTitle": null,
+    "seoDescription": null,
+    "data": {
+      "title": "Can crypto win over a Democratic Congress in 2027? Stand With Crypto’s Mason Lynaugh sees an opening for CLARITY",
+      "link": "https://cryptoslate.com/can-crypto-win-over-a-democratic-congress-in-2027-stand-with-cryptos-mason-lynaugh-sees-an-opening-for-clarity/",
+      "source": "CryptoSlate",
+      "pubDate": "2026-12-08T11:30:54.000Z",
+      "thumbnail": "https://cryptoslate.com/wp-content/uploads/2026/12/crypto-voters-capitol-steps.webp",
+      "tags": [
+        "DeFi",
+        "NFT",
+        "Web3"
+      ]
+    },
+    "reconciliation": {
+      "mergedRecords": 1,
+      "canonicalSelectionScore": 11.91
     }
   },
   {

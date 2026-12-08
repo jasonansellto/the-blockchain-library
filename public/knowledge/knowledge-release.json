@@ -3,31 +3,31 @@
   "knowledgeReleaseVersion": "2.1.0",
   "compilerVersion": "2.0.1",
   "schemaVersion": "2.0",
-  "buildId": "0f03f10a6d468ef9",
+  "buildId": "2f8c62440c2e0dc3",
   "source": {
-    "exportDate": "2026-12-07T17:01:51.730Z",
+    "exportDate": "2026-12-08T17:04:25.659Z",
     "version": "1.0.0",
     "schemaVersion": "1.0"
   },
-  "generatedAt": "2026-12-07T17:01:51.730Z",
+  "generatedAt": "2026-12-08T17:04:25.659Z",
   "totals": {
-    "rawObjects": 10837,
-    "canonicalObjects": 10782,
-    "edges": 26031,
-    "searchableObjects": 10782
+    "rawObjects": 10901,
+    "canonicalObjects": 10846,
+    "edges": 26050,
+    "searchableObjects": 10846
   },
   "quality": {
-    "rawObjects": 10837,
-    "canonicalObjects": 10782,
+    "rawObjects": 10901,
+    "canonicalObjects": 10846,
     "exactDuplicateRowsRemoved": 0,
     "canonicalMergeGroups": 48,
     "canonicalMergeExcessRows": 55,
     "duplicateCanonicalUids": 0,
-    "totalEdges": 26031,
+    "totalEdges": 26050,
     "unresolvedRelationships": 436,
     "uniqueMissingConcepts": 394,
     "selfEdgesSkipped": 21,
-    "missingSeoDescription": 8653,
+    "missingSeoDescription": 8716,
     "missingTags": 1002,
     "uncategorized": 428
   },
@@ -40,27 +40,27 @@
   "publicFiles": {
     "manifest.json": {
       "path": "/knowledge/manifest.json",
-      "sha256": "7bf0141714a4a2a52c771a628e5960b2aa91db79fa3d96f1b8e1351e7f80c8e7"
+      "sha256": "2fd61bb948d3339fcb0821453a5caf4a0387e73fe5c5eca20b6581f63279e22d"
     },
     "catalog.json": {
       "path": "/knowledge/catalog.json",
-      "sha256": "02c823ccc2bf02d5fffa31f3034f3c59b8c6a3b6d1916d8294a6b8883f82af9c"
+      "sha256": "42a0a84f31a8a2a9357c6c716d167b337c44c550ef20de1fb13eebc269c74986"
     },
     "graph.json": {
       "path": "/knowledge/graph.json",
-      "sha256": "5281e6a9546c4dabb2f99ca9ed46d66ba27c8b324f1b2d0ebb70c693cf20f128"
+      "sha256": "7b5910206e67af0a91d1aa050fcb5fa51d52eb1179e4d1af5ea65f219dd37135"
     },
     "related.json": {
       "path": "/knowledge/related.json",
-      "sha256": "660b8c5172da40edfe7e81f3fe9cfbc7707a30496f7456a242abe20b94ab76ea"
+      "sha256": "282a509fc50d00540d98ffa7b2d0f7166d7257113d5bcfbd5d2dbd08cbcb9b34"
     },
     "search-index.json": {
       "path": "/knowledge/search-index.json",
-      "sha256": "c7f090a954c43ef379c0b99f4d13efb8880c094ff66e97c97ce18b9db6c19cb5"
+      "sha256": "b8523c2311f5c13fab142bdb3d8b4e6daa54f291d3f4efb14cdff78cf5022ec7"
     },
     "reconciliation.json": {
       "path": "/knowledge/reconciliation.json",
-      "sha256": "ccdf4f414e30362259d0c7c9b9040fd50198bb7895da412b907b8ea75816d777"
+      "sha256": "c70704ab97f0ef019d36cea7bc4f7fcbf37f11e74e0ebe96546f87e5bdee543d"
     },
     "missing-concepts.json": {
       "path": "/knowledge/missing-concepts.json",
@@ -72,7 +72,7 @@
     },
     "source-map.json": {
       "path": "/knowledge/source-map.json",
-      "sha256": "3c9782575f02546675540bd3f32a7af6ac4217f4a1516e6ad1e746191a4aac5f"
+      "sha256": "700c64fdf5a840e7ab2341e4143325804fb0075830c3eefc20e083afb09b4da8"
     }
   },
   "syncContract": {
