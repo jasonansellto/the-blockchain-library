@@ -1,16 +1,16 @@
 {
   "compilerVersion": "2.0.1",
   "schemaVersion": "2.0",
-  "buildId": "2f8c62440c2e0dc3",
+  "buildId": "b4caee9233778b10",
   "source": {
-    "exportDate": "2026-12-08T17:04:25.659Z",
+    "exportDate": "2026-12-09T23:02:56.707Z",
     "version": "1.0.0",
     "schemaVersion": "1.0"
   },
-  "generatedAt": "2026-12-08T17:04:25.659Z",
+  "generatedAt": "2026-12-09T23:02:56.707Z",
   "sourceCounts": {
     "glossary": 734,
-    "articles": 745,
+    "articles": 746,
     "books": 98,
     "research": 294,
     "learning-paths": 12,
@@ -19,27 +19,27 @@
     "rpc": 160,
     "authors": 1,
     "categories": 86,
-    "news": 8564,
+    "news": 8635,
     "newsletters": 27
   },
   "totals": {
-    "rawObjects": 10901,
-    "canonicalObjects": 10846,
-    "edges": 26050,
-    "searchableObjects": 10846
+    "rawObjects": 10973,
+    "canonicalObjects": 10917,
+    "edges": 26073,
+    "searchableObjects": 10917
   },
   "quality": {
-    "rawObjects": 10901,
-    "canonicalObjects": 10846,
+    "rawObjects": 10973,
+    "canonicalObjects": 10917,
     "exactDuplicateRowsRemoved": 0,
-    "canonicalMergeGroups": 48,
-    "canonicalMergeExcessRows": 55,
+    "canonicalMergeGroups": 49,
+    "canonicalMergeExcessRows": 56,
     "duplicateCanonicalUids": 0,
-    "totalEdges": 26050,
+    "totalEdges": 26073,
     "unresolvedRelationships": 436,
     "uniqueMissingConcepts": 394,
     "selfEdgesSkipped": 21,
-    "missingSeoDescription": 8716,
+    "missingSeoDescription": 8786,
     "missingTags": 1002,
     "uncategorized": 428
   },

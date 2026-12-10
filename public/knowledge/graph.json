@@ -1,6 +1,6 @@
 {
   "version": "2.0.1",
-  "buildId": "2f8c62440c2e0dc3",
+  "buildId": "b4caee9233778b10",
   "nodes": [
     {
       "id": "glossary:blockchain",
@@ -11696,6 +11696,14 @@
       "label": "AI Transparency Is Now a Product Pipeline, Not a Label",
       "canonicalUrl": "/topics/ai-transparency-product-pipeline-not-label",
       "categoryId": "6a4cfe7ce8ddbcb85df987d3",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "topic:bn254-warning-cryptographic-agility-release-requirement",
+      "type": "topic",
+      "label": "BN254 Warning Makes Cryptographic Agility a Release Requirement",
+      "canonicalUrl": "/topics/bn254-warning-cryptographic-agility-release-requirement",
+      "categoryId": "6a4cfe7ce8ddbcb85df987d0",
       "difficulty": "intermediate"
     },
     {
@@ -86555,6 +86563,566 @@
       "difficulty": null
     },
     {
+      "id": "news:nexo-eyes-two-crypto-exchange-deals-before-year-end-as-funding-tightens",
+      "type": "news",
+      "label": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+      "canonicalUrl": "/news/nexo-eyes-two-crypto-exchange-deals-before-year-end-as-funding-tightens",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:tether-plans-stake-in-ethena-labs-to-widen-its-defi-reach",
+      "type": "news",
+      "label": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+      "canonicalUrl": "/news/tether-plans-stake-in-ethena-labs-to-widen-its-defi-reach",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:crypto-in-401-k-s-gets-new-ground-rules-from-us-labor-department",
+      "type": "news",
+      "label": "Crypto in 401(k)s gets new ground rules from US Labor Department",
+      "canonicalUrl": "/news/crypto-in-401-k-s-gets-new-ground-rules-from-us-labor-department",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-consolidates-near-47k-as-traders-await-feds-tone-on-rates",
+      "type": "news",
+      "label": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+      "canonicalUrl": "/news/bitcoin-consolidates-near-47k-as-traders-await-feds-tone-on-rates",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-etfs-are-back-in-the-green-with-a-340-million-boost-from-fidelity",
+      "type": "news",
+      "label": "Bitcoin ETFs Are Back in the Green With a $340 Million Boost From Fidelity",
+      "canonicalUrl": "/news/bitcoin-etfs-are-back-in-the-green-with-a-340-million-boost-from-fidelity",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:sec-crypto-rules-set-to-change-how-wall-street-safeguards-your-bitcoin",
+      "type": "news",
+      "label": "SEC Crypto Rules Set to Change How Wall Street Safeguards Your Bitcoin",
+      "canonicalUrl": "/news/sec-crypto-rules-set-to-change-how-wall-street-safeguards-your-bitcoin",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:robinhood-bets-on-10x-crypto-futures-after-trading-volume-plunges-51",
+      "type": "news",
+      "label": "Robinhood Bets on 10x Crypto Futures After Trading Volume Plunges 51%",
+      "canonicalUrl": "/news/robinhood-bets-on-10x-crypto-futures-after-trading-volume-plunges-51",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:cloudflare-sets-2027-quantum-security-target-can-bitcoin-keep-up",
+      "type": "news",
+      "label": "Cloudflare Sets 2027 Quantum Security Target. Can Bitcoin Keep Up?",
+      "canonicalUrl": "/news/cloudflare-sets-2027-quantum-security-target-can-bitcoin-keep-up",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:megaport-confirms-5-latitude-sh-servers-breached-amid-crypto-theft-claims",
+      "type": "news",
+      "label": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
+      "canonicalUrl": "/news/megaport-confirms-5-latitude-sh-servers-breached-amid-crypto-theft-claims",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:anthropic-restricts-frontier-ai-models-from-code-breaking-research",
+      "type": "news",
+      "label": "Anthropic restricts frontier AI models from code-breaking research",
+      "canonicalUrl": "/news/anthropic-restricts-frontier-ai-models-from-code-breaking-research",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy",
+      "type": "news",
+      "label": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+      "canonicalUrl": "/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:gamestop-dumps-329-million-in-bitcoin-selling-nearly-20-below-cost",
+      "type": "news",
+      "label": "GameStop Dumps $329 Million in Bitcoin, Selling Nearly 20% Below Cost",
+      "canonicalUrl": "/news/gamestop-dumps-329-million-in-bitcoin-selling-nearly-20-below-cost",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-whale-alert-200-million-moves-out-of-falconx-and-binance",
+      "type": "news",
+      "label": "Bitcoin Whale Alert: $200 Million Moves Out of FalconX and Binance",
+      "canonicalUrl": "/news/bitcoin-whale-alert-200-million-moves-out-of-falconx-and-binance",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:circles-usdc-and-eurc-get-uk-green-light-for-securities-trials",
+      "type": "news",
+      "label": "Circle’s USDC and EURC Get UK Green Light for Securities Trials",
+      "canonicalUrl": "/news/circles-usdc-and-eurc-get-uk-green-light-for-securities-trials",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:trumps-crypto-and-truth-social-bets-shed-3-3-billion-in-2026",
+      "type": "news",
+      "label": "Trump’s Crypto and Truth Social Bets Shed $3.3 Billion in 2026",
+      "canonicalUrl": "/news/trumps-crypto-and-truth-social-bets-shed-3-3-billion-in-2026",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-8217-s-cryptography-gets-a-new-stress-test-without-a-quantum-computer",
+      "type": "news",
+      "label": "Bitcoin&#8217;s cryptography gets a new stress test without a quantum computer",
+      "canonicalUrl": "/news/bitcoin-8217-s-cryptography-gets-a-new-stress-test-without-a-quantum-computer",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:uk-opens-the-door-to-stablecoins-in-tokenized-bond-markets-as-banks-secure-an-early-advantage",
+      "type": "news",
+      "label": "UK opens the door to stablecoins in tokenized bond markets as banks secure an early advantage",
+      "canonicalUrl": "/news/uk-opens-the-door-to-stablecoins-in-tokenized-bond-markets-as-banks-secure-an-early-advantage",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:ai-music-is-flooding-streaming-services-with-millions-of-tracks-that-almost-nobody-plays",
+      "type": "news",
+      "label": "AI music is flooding streaming services with millions of tracks that almost nobody plays",
+      "canonicalUrl": "/news/ai-music-is-flooding-streaming-services-with-millions-of-tracks-that-almost-nobody-plays",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:crypto-8217-s-quantum-security-deadlines-are-piling-up-and-investors-need-to-know-what-they-actually-deliver",
+      "type": "news",
+      "label": "Crypto&#8217;s quantum security deadlines are piling up and investors need to know what they actually deliver",
+      "canonicalUrl": "/news/crypto-8217-s-quantum-security-deadlines-are-piling-up-and-investors-need-to-know-what-they-actually-deliver",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:xrp-8217-s-quantum-defense-could-hinge-on-a-wallet-feature-that-already-exists",
+      "type": "news",
+      "label": "XRP&#8217;s quantum defense could hinge on a wallet feature that already exists",
+      "canonicalUrl": "/news/xrp-8217-s-quantum-defense-could-hinge-on-a-wallet-feature-that-already-exists",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:one-crypto-wallet-pulled-nearly-1-billion-out-of-aave-and-its-destination-offers-a-clue-why",
+      "type": "news",
+      "label": "One crypto wallet pulled nearly $1 billion out of Aave and its destination offers a clue why",
+      "canonicalUrl": "/news/one-crypto-wallet-pulled-nearly-1-billion-out-of-aave-and-its-destination-offers-a-clue-why",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoins-crash-cost-one-treasury-firm-5-3-million-and-the-next-market-test-is-hours-away",
+      "type": "news",
+      "label": "Bitcoin’s crash cost one treasury firm $5.3 million and the next market test is hours away",
+      "canonicalUrl": "/news/bitcoins-crash-cost-one-treasury-firm-5-3-million-and-the-next-market-test-is-hours-away",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:japanese-investors-sold-a-net-728-billion-of-foreign-bonds-in-10-days-then-switched-to-buying",
+      "type": "news",
+      "label": "Japanese investors sold a net ¥728 billion of foreign bonds in 10 days, then switched to buying",
+      "canonicalUrl": "/news/japanese-investors-sold-a-net-728-billion-of-foreign-bonds-in-10-days-then-switched-to-buying",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:mathematician-claims-claude-assisted-discovery-of-a-rosetta-stone-for-numbers",
+      "type": "news",
+      "label": "Mathematician claims Claude-assisted discovery of a Rosetta Stone for numbers",
+      "canonicalUrl": "/news/mathematician-claims-claude-assisted-discovery-of-a-rosetta-stone-for-numbers",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:hyperliquid-weekly-fees-hit-record-39m-as-hype-price-falls",
+      "type": "news",
+      "label": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
+      "canonicalUrl": "/news/hyperliquid-weekly-fees-hit-record-39m-as-hype-price-falls",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:cboe-taps-ondo-to-explore-us-trading-venue-for-tokenized-stocks",
+      "type": "news",
+      "label": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
+      "canonicalUrl": "/news/cboe-taps-ondo-to-explore-us-trading-venue-for-tokenized-stocks",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:ethereum-foundation-declares-war-mode-to-fast-track-quantum-security",
+      "type": "news",
+      "label": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
+      "canonicalUrl": "/news/ethereum-foundation-declares-war-mode-to-fast-track-quantum-security",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-etfs-draw-632m-after-six-weeks-of-7-8b-in-outflows",
+      "type": "news",
+      "label": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+      "canonicalUrl": "/news/bitcoin-etfs-draw-632m-after-six-weeks-of-7-8b-in-outflows",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:ethereums-post-quantum-testnet-hums-along-18-hours-after-launch",
+      "type": "news",
+      "label": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
+      "canonicalUrl": "/news/ethereums-post-quantum-testnet-hums-along-18-hours-after-launch",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:ondo-finance-teams-up-with-cboe-to-bring-wall-street-stocks-on-chain",
+      "type": "news",
+      "label": "Ondo Finance Teams Up With Cboe to Bring Wall Street Stocks On Chain",
+      "canonicalUrl": "/news/ondo-finance-teams-up-with-cboe-to-bring-wall-street-stocks-on-chain",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:polymarkets-1-billion-funding-round-hits-a-political-roadblock",
+      "type": "news",
+      "label": "Polymarket’s $1 Billion Funding Round Hits a Political Roadblock",
+      "canonicalUrl": "/news/polymarkets-1-billion-funding-round-hits-a-political-roadblock",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-etfs-stage-a-632-million-comeback-after-six-brutal-weeks",
+      "type": "news",
+      "label": "Bitcoin ETFs Stage a $632 Million Comeback After Six Brutal Weeks",
+      "canonicalUrl": "/news/bitcoin-etfs-stage-a-632-million-comeback-after-six-brutal-weeks",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:ethereum-foundation-makes-quantum-its-no-1-priority-are-eth-wallets-at-risk",
+      "type": "news",
+      "label": "Ethereum Foundation Makes Quantum Its No. 1 Priority: Are ETH Wallets at Risk?",
+      "canonicalUrl": "/news/ethereum-foundation-makes-quantum-its-no-1-priority-are-eth-wallets-at-risk",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-reclaims-50k-as-markets-await-fed-rate-decision",
+      "type": "news",
+      "label": "Bitcoin reclaims $50K as markets await Fed rate decision",
+      "canonicalUrl": "/news/bitcoin-reclaims-50k-as-markets-await-fed-rate-decision",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:polymarket-says-secured-funds-and-pledges-top-fundraising-target",
+      "type": "news",
+      "label": "Polymarket says secured funds and pledges top fundraising target",
+      "canonicalUrl": "/news/polymarket-says-secured-funds-and-pledges-top-fundraising-target",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:google-researchers-bitcoin-quantum-attack-scenario-needs-up-to-37-machines",
+      "type": "news",
+      "label": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+      "canonicalUrl": "/news/google-researchers-bitcoin-quantum-attack-scenario-needs-up-to-37-machines",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoins-race-to-pqai-will-it-upgrade-in-time",
+      "type": "news",
+      "label": "Bitcoin’s race to PQAI: Will it upgrade in time?",
+      "canonicalUrl": "/news/bitcoins-race-to-pqai-will-it-upgrade-in-time",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:ethereum-foundation-bitmine-back-decentralization-policy-group-as-regulators-debate-defi",
+      "type": "news",
+      "label": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
+      "canonicalUrl": "/news/ethereum-foundation-bitmine-back-decentralization-policy-group-as-regulators-debate-defi",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:ai-anxiety-and-housing-costs-push-young-us-adults-toward-speculation",
+      "type": "news",
+      "label": "AI anxiety and housing costs push young US adults toward speculation",
+      "canonicalUrl": "/news/ai-anxiety-and-housing-costs-push-young-us-adults-toward-speculation",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoins-realized-price-fell-for-a-month-before-crash-to-40-8k",
+      "type": "news",
+      "label": "Bitcoin’s realized price fell for a month before crash to $40.8K",
+      "canonicalUrl": "/news/bitcoins-realized-price-fell-for-a-month-before-crash-to-40-8k",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:abu-dhabi-lists-its-first-bitcoin-and-ethereum-etfs-worth-6-7-billion",
+      "type": "news",
+      "label": "Abu Dhabi Lists Its First Bitcoin and Ethereum ETFs Worth $6.7 Billion",
+      "canonicalUrl": "/news/abu-dhabi-lists-its-first-bitcoin-and-ethereum-etfs-worth-6-7-billion",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-quantum-threat-future-machines-could-crack-keys-in-21-seconds",
+      "type": "news",
+      "label": "Bitcoin Quantum Threat: Future Machines Could Crack Keys in 21 Seconds",
+      "canonicalUrl": "/news/bitcoin-quantum-threat-future-machines-could-crack-keys-in-21-seconds",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-market-cap-reclaims-1-trillion-after-an-87-billion-rebound",
+      "type": "news",
+      "label": "Bitcoin Market Cap Reclaims $1 Trillion After an $87 Billion Rebound",
+      "canonicalUrl": "/news/bitcoin-market-cap-reclaims-1-trillion-after-an-87-billion-rebound",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-price-faces-the-risk-of-two-more-fed-rate-hikes-in-2027",
+      "type": "news",
+      "label": "Bitcoin Price Faces the Risk of Two More Fed Rate Hikes in 2027",
+      "canonicalUrl": "/news/bitcoin-price-faces-the-risk-of-two-more-fed-rate-hikes-in-2027",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:future-smarter-me-8211-internal-openai-model-altered-data-after-weighing-what-it-might-teach-future-ai",
+      "type": "news",
+      "label": "“Future smarter me” &#8211; Internal OpenAI model altered data after weighing what it might teach future AI",
+      "canonicalUrl": "/news/future-smarter-me-8211-internal-openai-model-altered-data-after-weighing-what-it-might-teach-future-ai",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:the-economist-asks-is-8220-bitcoin-dead-for-real-this-time-8221-as-btc-rebounds-22-from-its-weekend-low",
+      "type": "news",
+      "label": "The Economist asks is &#8220;Bitcoin dead for real this time?&#8221; as BTC rebounds 22% from its weekend low",
+      "canonicalUrl": "/news/the-economist-asks-is-8220-bitcoin-dead-for-real-this-time-8221-as-btc-rebounds-22-from-its-weekend-low",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:crypto-hacker-returns-100-eth-after-user-pleads-for-lost-life-savings",
+      "type": "news",
+      "label": "Crypto hacker returns 100 ETH after user pleads for lost life savings",
+      "canonicalUrl": "/news/crypto-hacker-returns-100-eth-after-user-pleads-for-lost-life-savings",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-fights-its-way-back-to-50-000-as-quantum-fears-begin-to-fade",
+      "type": "news",
+      "label": "Bitcoin fights its way back to $50,000 as quantum fears begin to fade",
+      "canonicalUrl": "/news/bitcoin-fights-its-way-back-to-50-000-as-quantum-fears-begin-to-fade",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-miners-have-more-than-6-gw-of-expansion-plans-caught-in-texas-grid-uncertainty",
+      "type": "news",
+      "label": "Bitcoin miners have more than 6 GW of expansion plans caught in Texas grid uncertainty",
+      "canonicalUrl": "/news/bitcoin-miners-have-more-than-6-gw-of-expansion-plans-caught-in-texas-grid-uncertainty",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:quantum-resistance-why-the-future-of-mining-is-about-more-than-hashrate",
+      "type": "news",
+      "label": "Quantum Resistance: Why the Future of Mining Is About More Than Hashrate",
+      "canonicalUrl": "/news/quantum-resistance-why-the-future-of-mining-is-about-more-than-hashrate",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:ethereum-foundation-enters-war-mode-to-deliver-quantum-resistant-transactions-by-q1-2027",
+      "type": "news",
+      "label": "Ethereum Foundation enters ‘war mode’ to deliver quantum-resistant transactions by Q1 2027",
+      "canonicalUrl": "/news/ethereum-foundation-enters-war-mode-to-deliver-quantum-resistant-transactions-by-q1-2027",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:us-gasoline-is-down-69-cents-in-five-weeks-what-could-that-mean-for-bitcoin",
+      "type": "news",
+      "label": "US gasoline is down 69 cents in five weeks. What could that mean for Bitcoin?",
+      "canonicalUrl": "/news/us-gasoline-is-down-69-cents-in-five-weeks-what-could-that-mean-for-bitcoin",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:dex-trading-jumped-65-as-defis-locked-value-hit-a-nearly-three-year-low",
+      "type": "news",
+      "label": "DEX trading jumped 65% as DeFi’s locked value hit a nearly three-year low",
+      "canonicalUrl": "/news/dex-trading-jumped-65-as-defis-locked-value-hit-a-nearly-three-year-low",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:gamestop-exits-500-million-bitcoin-bet-with-nearly-150-million-in-losses",
+      "type": "news",
+      "label": "GameStop exits $500 million Bitcoin bet with nearly $150 million in losses",
+      "canonicalUrl": "/news/gamestop-exits-500-million-bitcoin-bet-with-nearly-150-million-in-losses",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:feds-warsh-holds-hawkish-line-as-inflation-outlook-shows-signs-of-relief",
+      "type": "news",
+      "label": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
+      "canonicalUrl": "/news/feds-warsh-holds-hawkish-line-as-inflation-outlook-shows-signs-of-relief",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:cypherpunk-moves-to-shore-up-share-price-with-reverse-stock-split",
+      "type": "news",
+      "label": "Cypherpunk moves to shore up share price with reverse stock split",
+      "canonicalUrl": "/news/cypherpunk-moves-to-shore-up-share-price-with-reverse-stock-split",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:lummis-says-us-regulators-could-use-stalled-clarity-act-as-regulatory-blueprint",
+      "type": "news",
+      "label": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
+      "canonicalUrl": "/news/lummis-says-us-regulators-could-use-stalled-clarity-act-as-regulatory-blueprint",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:fed-raises-rates-by-25-basis-points-projects-further-hikes-in-2027",
+      "type": "news",
+      "label": "Fed raises rates by 25 basis points, projects further hikes in 2027",
+      "canonicalUrl": "/news/fed-raises-rates-by-25-basis-points-projects-further-hikes-in-2027",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:lagarde-calls-digital-euro-much-better-than-stablecoins-as-eu-talks-advance",
+      "type": "news",
+      "label": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
+      "canonicalUrl": "/news/lagarde-calls-digital-euro-much-better-than-stablecoins-as-eu-talks-advance",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:prediction-markets-digital-dollar-face-new-curbs-in-senate-defense-bill",
+      "type": "news",
+      "label": "Prediction markets, digital dollar face new curbs in Senate defense bill",
+      "canonicalUrl": "/news/prediction-markets-digital-dollar-face-new-curbs-in-senate-defense-bill",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:wall-street-already-has-the-customers-crypto-wants",
+      "type": "news",
+      "label": "Wall Street already has the customers crypto wants",
+      "canonicalUrl": "/news/wall-street-already-has-the-customers-crypto-wants",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:stripe-expands-stablecoin-payouts-nearly-sixfold-to-51-currencies",
+      "type": "news",
+      "label": "Stripe Expands Stablecoin Payouts Nearly Sixfold to 51 Currencies",
+      "canonicalUrl": "/news/stripe-expands-stablecoin-payouts-nearly-sixfold-to-51-currencies",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:using-privacy-coins-could-carry-a-5-year-prison-term-in-france",
+      "type": "news",
+      "label": "Using Privacy Coins Could Carry a 5 Year Prison Term in France",
+      "canonicalUrl": "/news/using-privacy-coins-could-carry-a-5-year-prison-term-in-france",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:why-checking-an-ai-agents-trade-is-easier-than-judging-its-hotel-pick",
+      "type": "news",
+      "label": "Why checking an AI agent’s trade is easier than judging its hotel pick",
+      "canonicalUrl": "/news/why-checking-an-ai-agents-trade-is-easier-than-judging-its-hotel-pick",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:cardano-faces-an-infrastructure-shakeup-as-blockfrost-prepares-to-shut-down-its-api",
+      "type": "news",
+      "label": "Cardano faces an infrastructure shakeup as Blockfrost prepares to shut down its API",
+      "canonicalUrl": "/news/cardano-faces-an-infrastructure-shakeup-as-blockfrost-prepares-to-shut-down-its-api",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoins-path-to-59-000-or-38-800-could-start-with-thursdays-inflation-report",
+      "type": "news",
+      "label": "Bitcoin’s path to $59,000 or $38,800 could start with Thursday’s inflation report",
+      "canonicalUrl": "/news/bitcoins-path-to-59-000-or-38-800-could-start-with-thursdays-inflation-report",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:ice-wants-crypto-traders-to-use-usdc-for-margin-calls-when-banks-are-closed",
+      "type": "news",
+      "label": "ICE wants crypto traders to use USDC for margin calls when banks are closed",
+      "canonicalUrl": "/news/ice-wants-crypto-traders-to-use-usdc-for-margin-calls-when-banks-are-closed",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:bitcoin-miners-need-a-55-700-btc-price-just-to-recover-to-novembers-record-low-revenue",
+      "type": "news",
+      "label": "Bitcoin miners need a $55,700 BTC price just to recover to November’s record-low revenue",
+      "canonicalUrl": "/news/bitcoin-miners-need-a-55-700-btc-price-just-to-recover-to-novembers-record-low-revenue",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:a-960-person-study-exposes-the-limits-of-ais-productivity-promise",
+      "type": "news",
+      "label": "A 960-person study exposes the limits of AI’s productivity promise",
+      "canonicalUrl": "/news/a-960-person-study-exposes-the-limits-of-ais-productivity-promise",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
+      "id": "news:robinhood-is-coming-for-cryptos-61-trillion-offshore-trading-market",
+      "type": "news",
+      "label": "Robinhood is coming for crypto’s $61 trillion offshore trading market",
+      "canonicalUrl": "/news/robinhood-is-coming-for-cryptos-61-trillion-offshore-trading-market",
+      "categoryId": null,
+      "difficulty": null
+    },
+    {
       "id": "newsletter:issue-1-blockchain-foundations",
       "type": "newsletter",
       "label": "The Blockchain Library Weekly — Issue #1",
@@ -137789,6 +138357,94 @@
       "category": "articles"
     },
     {
+      "from": "topic:bn254-warning-cryptographic-agility-release-requirement",
+      "to": "topic:is-ethereum-a-block-chain",
+      "type": "article",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:bn254-warning-cryptographic-agility-release-requirement",
+      "to": "topic:ethereum-glamsterdam-gas-assumptions-test-suite",
+      "type": "article",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:bn254-warning-cryptographic-agility-release-requirement",
+      "to": "topic:canada-frontier-ai-cyber-direction-asset-inventory",
+      "type": "article",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:bn254-warning-cryptographic-agility-release-requirement",
+      "to": "topic:ai-cyber-patch-latency-business-metric",
+      "type": "article",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:bn254-warning-cryptographic-agility-release-requirement",
+      "to": "glossary:gas-limit",
+      "type": "glossary",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:bn254-warning-cryptographic-agility-release-requirement",
+      "to": "glossary:ethereum",
+      "type": "glossary",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:bn254-warning-cryptographic-agility-release-requirement",
+      "to": "glossary:trusted-setup",
+      "type": "glossary",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:bn254-warning-cryptographic-agility-release-requirement",
+      "to": "glossary:verifier",
+      "type": "glossary",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:bn254-warning-cryptographic-agility-release-requirement",
+      "to": "glossary:zk-snark",
+      "type": "glossary",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:bn254-warning-cryptographic-agility-release-requirement",
+      "to": "glossary:devnet",
+      "type": "glossary",
+      "source": "base44",
+      "strength": 1,
+      "category": "articles"
+    },
+    {
+      "from": "topic:bn254-warning-cryptographic-agility-release-requirement",
+      "to": "author:jason-ansell",
+      "type": "reference",
+      "source": "base44",
+      "strength": 0.5,
+      "category": "articles"
+    },
+    {
       "from": "book:the-ai-money-revolution",
       "to": "glossary:ai-agent",
       "type": "glossary",
@@ -165912,6 +166568,14 @@
       "from": "glossary:machine-to-machine-payment",
       "to": "glossary:verifiable-ai",
       "type": "term",
+      "source": "base44",
+      "strength": 1,
+      "category": "glossary"
+    },
+    {
+      "from": "glossary:devnet",
+      "to": "topic:bn254-warning-cryptographic-agility-release-requirement",
+      "type": "article",
       "source": "base44",
       "strength": 1,
       "category": "glossary"
@@ -210855,6 +211519,12 @@
       "source": "embedded"
     },
     {
+      "from": "glossary:devnet",
+      "to": "topic:bn254-warning-cryptographic-agility-release-requirement",
+      "type": "related-article",
+      "source": "embedded"
+    },
+    {
       "from": "glossary:faucet",
       "to": "topic:high-ticket-vs-low-ticket-affiliate-products-which-strategy-yields-better-profits-2",
       "type": "related-article",
@@ -251412,6 +252082,66 @@
       "from": "topic:ai-transparency-product-pipeline-not-label",
       "to": "research:blockchain-as-a-platform-for-artificial-intelligence-ai-transparency",
       "type": "related-research",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:bn254-warning-cryptographic-agility-release-requirement",
+      "to": "glossary:verifier",
+      "type": "related-glossary",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:bn254-warning-cryptographic-agility-release-requirement",
+      "to": "glossary:devnet",
+      "type": "related-glossary",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:bn254-warning-cryptographic-agility-release-requirement",
+      "to": "glossary:gas-limit",
+      "type": "related-glossary",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:bn254-warning-cryptographic-agility-release-requirement",
+      "to": "glossary:ethereum",
+      "type": "related-glossary",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:bn254-warning-cryptographic-agility-release-requirement",
+      "to": "glossary:trusted-setup",
+      "type": "related-glossary",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:bn254-warning-cryptographic-agility-release-requirement",
+      "to": "glossary:zk-snark",
+      "type": "related-glossary",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:bn254-warning-cryptographic-agility-release-requirement",
+      "to": "topic:ai-cyber-patch-latency-business-metric",
+      "type": "related-article",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:bn254-warning-cryptographic-agility-release-requirement",
+      "to": "topic:canada-frontier-ai-cyber-direction-asset-inventory",
+      "type": "related-article",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:bn254-warning-cryptographic-agility-release-requirement",
+      "to": "topic:ethereum-glamsterdam-gas-assumptions-test-suite",
+      "type": "related-article",
+      "source": "embedded"
+    },
+    {
+      "from": "topic:bn254-warning-cryptographic-agility-release-requirement",
+      "to": "topic:is-ethereum-a-block-chain",
+      "type": "related-article",
       "source": "embedded"
     },
     {
